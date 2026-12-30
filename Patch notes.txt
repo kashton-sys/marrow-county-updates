@@ -1,3 +1,26 @@
+VERSION 3.2.0
+
+YOUR CHARACTER
+- Make your own character. Pick "Your character" on the main menu or in the Esc menu.
+- Skin, build, hair, beards, hats, glasses and masks, tops, trousers, shoes, neck, back and hands, in 21 colours.
+- 24 ready-made outfits, from normal to very goofy, with plenty of drip. Or press random. Save up to four outfits.
+- Friends with 3.2 see your clothes. You see your own sleeves and gloves too.
+- A Neighbor that copies a friend now copies their outfit.
+
+HANDS, WEAPONS AND SURFACES
+- New hands with real fingers that grip what you hold. You hold guns with both hands.
+- Every weapon is rebuilt, and food, drinks and tools look like what they are.
+- Sharper brick, wood, metal, cloth, skin, roads, grass and dirt.
+
+FIXES
+- No more pieces of roof floating in the distance.
+- Church steeples no longer float above the roof.
+
+VERSION 3.1.2
+
+- Fixed pieces of roof floating in the distance.
+
+
 VERSION 3.1.1
 
 - Invite friends with a name you pick instead of a long code. Host a county, press Esc, pick "Invite over the internet", type a name and press Open. Friends type that name under "Join a friend".
