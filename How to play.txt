@@ -38,7 +38,17 @@ the power dies, how cold it is, and if friends can hurt each other. It can't be 
 
 YOUR CHARACTER
 Pick "Your character" on the main menu, or press Esc in a county. Choose a ready-made outfit, or every piece
-and colour yourself. You can save four outfits. Friends see your clothes if they have version 3.2 or newer.
+and colour yourself. You can save four outfits. Friends see what you wear.
+On the "Past" page you pick an old job and traits. They count from your next new life.
+
+CLOTHES
+Clothes can be warm, waterproof, padded, quiet or loud. Each page of "Your character" says what a piece does,
+and the "Clothes" page adds it all up. Warm is good in snow and bad in the desert.
+They get dirty, bloody and torn. Monsters smell old blood, dirt gets in wounds, and holes let in the cold.
+Wash      stand next to a sink, tub, washing machine, pond or river: Esc, Your character, Clothes, Wash.
+Sew       same page. 1 cloth and a needle and thread fixes everything, 2 cloth and tape fixes half.
+Clean clothes from closets fix it all at once: hold them and click.
+Ten special pieces are locked until you find or earn them. The Clothes page says how.
 
 CONTROLS (these are the usual keys, change them in Settings, "Keys, controller, voice")
 WASD move        Shift run          Ctrl or C crouch    Space jump
@@ -54,6 +64,7 @@ V radio (answers when it rings)       N mute or unmute your radio
 L health         K orders for companions
 P scores         F4 admin view (host) F3 speed           F11 fullscreen
 F1 list of controls                   Z point, hold for hand signs
+F2 host menu                          F5 fly, F6 walk through walls (host, and friends the host lets in)
 U hold to talk to friends             O hold for the walkie-talkie
 Esc menu, settings and field guide
 Xbox style controllers work too. The buttons are shown on screen as soon as you use one.
@@ -108,6 +119,17 @@ Nothing is sent anywhere.
 GUNS
 Everything hears a gunshot. Guns get dirty, and dirty guns jam: press R. Hold a cleaning kit and click
 to clean your dirtiest gun. Hold a suppressor and click to fit it. It burns out in the end.
+
+HOST MENU
+F2 opens it. Fly, walk through walls, spawn items, creatures, things and buildings, change the time and weather.
+The "Friends" page has a switch for each friend. It turns off by itself when they leave.
+
+MOUNTAINS (new counties only)
+You can climb them. Uphill is slower, the top is cold, and each peak has a small camp. Build only on flat spots.
+
+WILD WEATHER
+Floods, tornadoes, thick fog, dry lightning, ash storms and blizzards. Each land has its own. The radio warns you.
+Get under a roof. A gas mask keeps ash out. The Sandbox screen sets how often they come.
 
 BIKES, CARS AND BALLOONS (new counties have them parked around)
 Bike       quiet and free. E gets on and off.
