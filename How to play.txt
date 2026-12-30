@@ -10,11 +10,15 @@ PLAYING WITH FRIENDS
 3. Same house or Wi-Fi: friends pick "Join a friend" and choose the game from the list,
    or type the address shown in the host's Esc menu.
 4. Over the internet, no VPN and no router setup:
-   - The host opens a county, presses Esc and picks "Invite over the internet".
-   - The friend opens "Join a friend", then the internet option. Each of you gets a code.
-   - Send each other your codes, paste them in, and you connect.
-   Codes contain your internet address, so only share them with friends. A few very strict networks
-   (some schools and phone hotspots) can still block it. Everyone needs version 3.1 or newer.
+   - The host opens a county, presses Esc, picks "Invite over the internet", types any name and presses Open.
+   - Friends pick "Join a friend", then "Join over the internet", and type that name.
+   - The name stays saved and opens by itself next time you host. Capitals and spaces do not matter.
+   Anyone who knows the name can join, so pick one strangers would not guess. "Change" closes it.
+   How it works: both PCs find each other through the public peer-to-peer network that torrent apps use,
+   then connect straight to each other. Other PCs there can see your internet address, but not your name.
+   If a name does not work, both of you can pick "Use long codes instead" and swap codes. A few very
+   strict networks (some schools and phone hotspots) can block both. Names need version 3.1.1 or newer.
+
 CONTROLS
 WASD move        Shift run          Ctrl or C crouch    Space jump
 E use            Shift+E latch a door from inside, push or pull furniture, climb out
