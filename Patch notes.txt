@@ -1,3 +1,27 @@
+VERSION 3.4.0
+
+EVERYONE NEEDS 3.4 TO PLAY TOGETHER. Older versions can't join.
+
+MOUNTAINS (new counties only)
+- Big mountains you can climb, with snow on top and a small camp at the peak. You see them from far away.
+- Going up is slower, it gets colder with height, and nobody sees through a mountain. You can only build on flat spots.
+
+CLOTHES THAT MATTER
+- Clothes can be warm, waterproof, padded, quiet or loud. "Your character" says what each one does.
+- They get dirty, bloody and torn, and everyone can see it. Blood smells, dirt gets in wounds, holes let in the cold.
+- Wash at a sink, tub, washing machine, pond or river. Sew with cloth and a needle, or cloth and tape.
+- Ten special pieces to find or earn. Once yours, they are yours in every county.
+
+WHO YOU WERE
+- Ten old jobs, plus good and bad traits. Each job is good at something and starts with a useful item.
+- Skills give you a special move at level 5 and level 10.
+
+WEATHER
+- Floods, tornadoes, thick fog, dry lightning, ash storms and blizzards, each only where it fits. Set how often on the Sandbox screen.
+
+HOST MENU
+- F2 opens it. F5 flies, F6 walks through walls. Spawn items, creatures, cars and whole buildings, or change the time and weather.
+- You choose which friends may use it. It is off for everyone until you turn it on.
 VERSION 3.3.0
 
 NEW PLAYERS
