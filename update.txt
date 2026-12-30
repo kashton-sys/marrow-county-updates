@@ -1,11 +1,18 @@
 MARROW-UPDATE 1
-version=3.0.2
+version=3.0.3
 file=3f43c5579cd3ebee02f3526fc797b42309835fc47104c26ec626dfd56bb1af93|4834|How to play.txt
-file=ee695f4507ba2dee0fa118a79024da59d1584492e144a57754beee48812409fb|704512|Marrow County.exe
-file=7b12674521db144c23ac95ba6da6e0a54a9facb4a093ead007f257058308e848|109568|Marrow Launcher.exe
-file=71c3d71f4f5cc2108d984c34a67aaff09f5315ad4b26f5e49878d1de3d12913e|2362|Patch notes.txt
-file=757e22f369dffc928e2dd522ad8e016be49416267acf8a82afd3dbc3e920700c|5|version.txt
+file=20aa84c99f829f07001277aa8e6d29fc28972e66de197d4b01a89c3f8b07abb2|704512|Marrow County.exe
+file=0462b0afa44d8eab51fb3712d5e813e9bd5d4852c2a1136425138db16c44c199|112128|Marrow Launcher.exe
+file=2584d8c38022d0979ee96db87d42f8ef2cf5660568e9f81f687229f4cb84d8cb|2598|Patch notes.txt
+file=fe3a89ae544ab9ef90bc739cf2e34faf8923d1d3cb70ea3f1a15d38641d383ac|5|version.txt
 notes:
+VERSION 3.0.3
+
+- The launcher has a button that puts a shortcut on your desktop.
+- The launcher has its own update button, so you can update it without touching the game.
+- The launcher no longer offers an older version as an update.
+
+
 VERSION 3.0.2
 
 - The game and launcher now say who made them: kashkfc.
