@@ -1,11 +1,29 @@
 MARROW-UPDATE 1
-version=3.2.0
-file=c9b857eed86f5b95f0fcca40df5c35d2eac8cc1bb377f3d0676d39c176953fc2|8310|How to play.txt
-file=2ea880c1d6b5c8c351e2a65a84dea5c9c7498e1ddc0c7a6d71942f792245c2bc|1117184|Marrow County.exe
-file=8955ae3450e2b17f35a2c9868d2fd779b5f7a8f5f9d406c6d6dcfd9438b67b00|112128|Marrow Launcher.exe
-file=85a838256eb3926871421fb2448718b1f7ae2c9f4ceaa8887064296835591b26|6194|Patch notes.txt
-file=a23c8e6b166f831a5bb3c1bde0b66b185c6e3e5905292e8a82afeaf8417a5476|5|version.txt
+version=3.3.0
+file=5e91ed4359b56bb98019bb574c4514d3305ce01b481360c1293257d40d2e151e|9787|How to play.txt
+file=bc7f360def764fcd3406d01c9371860be455650d9ac22fd745674512e9a15363|1173504|Marrow County.exe
+file=42183527e90bfd2b4338e816fe6086b12f8ad767a0ff392ff2afda84f1e3ed53|112128|Marrow Launcher.exe
+file=721aca92af6392aab2a1fb94d2631f68e294a49b32dd0daba5d94fce1db905fc|7240|Patch notes.txt
+file=6d26216726e266ff1daf5b180ec76344713a16633229e36606dc12acd465032c|5|version.txt
 notes:
+VERSION 3.3.0
+
+NEW PLAYERS
+- "Learn to play (5 minutes)" on the main menu. One house, one evening: walk, search, eat, board up and hide. Backspace skips a step.
+- A list of all the controls on the left of the screen. F1 hides it and brings it back.
+
+FRIENDS
+- Talk out loud with your own microphone. Hold U. You get quieter with distance and muffled through walls, and monsters hear you.
+- Walkie-talkie: hold O. Everyone already carries one and it needs no batteries. It crackles in storms, and something else out there may use it with your voice.
+- Point at things: tap Z and friends see a marker. Hold Z for hand signs: hi, stop, be quiet, run and help.
+
+YOUR WAY
+- Sandbox screen for new counties: monsters, loot, length of the day, when the power dies, how cold it is, and if friends can hurt each other.
+- Change any key. Settings, then "Keys, controller, voice".
+- Xbox style controllers work, with pictures of the buttons on screen.
+
+Everyone needs 3.3 to talk, point and see hand signs. Friends on 3.2 can still join.
+
 VERSION 3.2.0
 
 YOUR CHARACTER
