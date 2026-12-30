@@ -23,11 +23,12 @@ NEW HERE?
 Pick "Learn to play (5 minutes)" on the main menu. In a county, F1 shows or hides the list of all controls.
 
 TALKING WITH FRIENDS (everyone needs version 3.3 or newer)
-Hold U       talk with your own microphone. Quieter with distance, muffled through walls. Monsters hear you.
+Hold U       talk with your own microphone. Quieter with distance, muffled through walls. Monsters hear how loud you are, also when you play alone.
 Hold O       walkie-talkie, for friends who are far away. Everyone has one, no batteries. Storms make it crackle.
              If your radio is unmuted (N), monsters near you hear it too. Not every voice on it is a friend.
 Tap Z        point at something. Friends see a marker.
-Hold Z       hand signs: hi, stop, be quiet, run, help. Silent.
+Hold Z       hand signs: hi, stop, be quiet, run, help. Silent. Scroll for ten emotes and dances. Some are loud.
+             Moving, clicking or jumping ends one.
 Your voice goes from your PC to the host and on to your friends, nowhere else, and is never saved to a file. The host's
 game keeps the last few seconds of walkie-talkie talk while it runs. Settings, "Keys, controller, voice"
 has the volume, and can turn talking off or keep the microphone open all the time.
@@ -58,8 +59,9 @@ B build (hammer in hand), wheel to choose, click to place, R to turn
 Q block the window or door you look at with furniture from the same room
 H hide in a wardrobe or locker, or under a bed
 Tab inventory and crafting            G drop             1-6 hotbar
-F flashlight     R reload, clear a jam                  M map       J journal
-T type to people nearby               Y hold to speak to them
+F flashlight, torch, lantern or candle (puts in spare batteries when the flashlight is empty)
+R reload, clear a jam                  M map       J journal
+T type to people nearby
 V radio (answers when it rings)       N mute or unmute your radio
 L health         K orders for companions
 P scores         F4 admin view (host) F3 speed           F11 fullscreen
@@ -69,9 +71,30 @@ U hold to talk to friends             O hold for the walkie-talkie
 Esc menu, settings and field guide
 Xbox style controllers work too. The buttons are shown on screen as soon as you use one.
 
+LIGHT AT NIGHT
+Torch     1 plank and 1 cloth make two, anywhere. Hold it and press F. Burns 8 minutes, faster in rain.
+          Swing it as a weapon, or use it to light a campfire.
+Candle    small light, hard to see from outside. Rain puts it out.
+Lantern   never runs out. Light it in your hand with F, or place it.
+At home   build a standing torch, fire barrel or candle. E adds cloth or a plank, Shift+E puts it out.
+          You can cook on a fire barrel, and rain does not stop it.
+Batteries for the flashlight can be found, or made at a workbench. Light also shows monsters where you are.
+
+ARMOR
+Four slots next to your bag: head, body, arms, legs. Right-click a piece in your bag to put it on, or drag it there.
+Click a worn piece to take it off. Right-click it to mend it with tape or scrap. Metal is stronger but louder.
+
+BAGS, BELTS AND HOLSTERS
+Put on a school bag (12 more places), hiking pack (24 more), tool belt or pistol holster. Everyone can see them on you.
+
+MIRRORS
+Mirrors over washbasins and on some dressers show you, your clothes and your wounds. They show a mimic's real face.
+
 YOUR BODY
 Press L. Every part of you can be bruised, cut, burned or broken. Bandage bleeding, disinfect, stitch deep
 wounds, splint broken bones. Change dirty bandages. Bad legs slow you, bad arms ruin your swing.
+Bad wounds leave scars. A badly infected arm or leg can be cut off with an axe, machete or knife, below the elbow
+or knee. One arm can't hold rifles, shotguns or bows, one leg is slow. A bench makes a wooden arm or leg.
 The icons on the right are moodles: tired, hungry, panicked, in pain, drunk, well fed, rested and more.
 Red ones hurt you, green ones help. Open the inventory to read what each one does.
 
@@ -99,7 +122,7 @@ Look for red sky. A hive grows every day and sends things out. Kill the heart in
 a gun or fire. Hitting it wakes the whole house.
 
 PEOPLE
-Real survivors ask who you are. Answer with T, or hold Y and speak. Be decent. To win someone over,
+Real survivors ask who you are. Press T to type your answer. Be decent. To win someone over,
 treat their wounds, bring food, or hand them a weapon with Shift+E. Then ask them to join you.
 E                        tell them to wait or follow
 E with food or bandages  feed or treat them
