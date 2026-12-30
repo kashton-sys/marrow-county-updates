@@ -19,6 +19,10 @@ PLAYING WITH FRIENDS
    If a name does not work, both of you can pick "Use long codes instead" and swap codes. A few very
    strict networks (some schools and phone hotspots) can block both. Names need version 3.1.1 or newer.
 
+YOUR CHARACTER
+Pick "Your character" on the main menu, or press Esc in a county. Choose a ready-made outfit, or every piece
+and colour yourself. You can save four outfits. Friends see your clothes if they have version 3.2 or newer.
+
 CONTROLS
 WASD move        Shift run          Ctrl or C crouch    Space jump
 E use            Shift+E latch a door from inside, push or pull furniture, climb out
