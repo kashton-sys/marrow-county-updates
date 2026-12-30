@@ -1,11 +1,50 @@
 MARROW-UPDATE 1
-version=3.0.3
-file=3f43c5579cd3ebee02f3526fc797b42309835fc47104c26ec626dfd56bb1af93|4834|How to play.txt
-file=20aa84c99f829f07001277aa8e6d29fc28972e66de197d4b01a89c3f8b07abb2|704512|Marrow County.exe
-file=0462b0afa44d8eab51fb3712d5e813e9bd5d4852c2a1136425138db16c44c199|112128|Marrow Launcher.exe
-file=2584d8c38022d0979ee96db87d42f8ef2cf5660568e9f81f687229f4cb84d8cb|2598|Patch notes.txt
-file=fe3a89ae544ab9ef90bc739cf2e34faf8923d1d3cb70ea3f1a15d38641d383ac|5|version.txt
+version=3.1.0
+file=581abdf96f4adad718fdf62fea948a6b5738483b48e09a80d12b34bd52034e99|7686|How to play.txt
+file=89626b39139bc1491ef973755e25c8c229c966f088c03b5ebd1f23e0834097d7|1006592|Marrow County.exe
+file=bd2b0f38bf39c12a051ca7dc226b99199b6727a59c94c6ad7f82f5c9006d54c3|112128|Marrow Launcher.exe
+file=1e04ec1f7cfdfa491e8dd87e1e2269a326f37685b44b5401fd29124c1697f33a|4838|Patch notes.txt
+file=84e4509524fd99960badbac55254afcea330d7a10eabd6a5f1dcb45fc38c3f40|5|version.txt
 notes:
+VERSION 3.1
+
+Everyone who plays together needs 3.1. Start a NEW county to see the new map, houses and buildings. Old counties still open with their old map.
+
+FRIENDS
+- Join over the internet without a VPN or router setup. Host a county, press Esc, pick "Invite over the internet" and swap codes.
+- You no longer bump into friends or companions.
+
+THE COUNTY
+- The map is more than twice the size, with more towns, small villages and loners in the woods.
+- Houses have proper rooms, furniture that fits them, and real attics you can hide in. Pull the ladder up behind you.
+- Ladders up to roofs. New buildings: gun stores, sheriff and police stations, hospitals, clinics, fire stations, schools, churches, banks, diners, gas stations, a library and a city hall.
+- Checkpoints and army camps, with soldiers and police who guard them.
+- Prepper houses: rare, boarded up, loud to break into and full of good loot.
+- A real sky with sun, moon, stars, clouds and red light over the hives. Water ripples, grass sways, street lamps glow.
+
+GETTING AROUND
+- Bikes, cars you can repair or find running, and hot air balloons. Fuel comes from gas pumps until they run dry, then from your own still.
+
+POWER, WATER AND BROADCASTS
+- City power fails after about a week. The taps go brown, then dry.
+- Radios, car radios and powered TVs carry warnings: a helicopter that draws every monster along its path, herds, storms, airstrikes and lost convoys.
+
+YOUR BODY
+- Injuries on each part of the body, with bandages, stitches, splints and infection. Press L.
+- 29 moodles that help or hurt you.
+
+PEOPLE AND MONSTERS
+- Survivors and mimics hold real conversations, by typing or by voice. Voice understanding is rebuilt.
+- People hide in houses and walk the roads. Some join, some refuse, some rob or betray you, some are not people.
+- Ten orders for companions. Press K, or just say them.
+- Every sound effect is new, and people speak out loud.
+
+WINDOWS AND ALARMS
+- Broken windows still have glass. Clear it, or risk a cut. You can jump out at any height.
+- Furniture under a window no longer blocks you.
+- Fewer houses have alarms, and alarms stop by themselves.
+- You can no longer see through walls in tall buildings.
+
 VERSION 3.0.3
 
 - The launcher has a button that puts a shortcut on your desktop.
