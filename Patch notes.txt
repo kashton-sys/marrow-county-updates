@@ -1,3 +1,10 @@
+VERSION 3.1.1
+
+- Invite friends with a name you pick instead of a long code. Host a county, press Esc, pick "Invite over the internet", type a name and press Open. Friends type that name under "Join a friend".
+- You only set the name once. It opens by itself the next time you host.
+- The long codes are still there if a name does not work.
+- Fixed a crash when you left a county while it was still loading.
+
 VERSION 3.1
 
 Everyone who plays together needs 3.1. Start a NEW county to see the new map, houses and buildings. Old counties still open with their old map.
