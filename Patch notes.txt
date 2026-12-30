@@ -1,3 +1,10 @@
+VERSION 3.0.3
+
+- The launcher has a button that puts a shortcut on your desktop.
+- The launcher has its own update button, so you can update it without touching the game.
+- The launcher no longer offers an older version as an update.
+
+
 VERSION 3.0.2
 
 - The game and launcher now say who made them: kashkfc.
