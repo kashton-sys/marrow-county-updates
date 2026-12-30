@@ -9,9 +9,12 @@ PLAYING WITH FRIENDS
 2. One person picks "Host for friends". If Windows asks, allow it on private networks.
 3. Same house or Wi-Fi: friends pick "Join a friend" and choose the game from the list,
    or type the address shown in the host's Esc menu.
-4. Over the internet: the host forwards TCP port 27420 on their router and gives out their public
-   address, or everyone uses the same VPN tool.
-
+4. Over the internet, no VPN and no router setup:
+   - The host opens a county, presses Esc and picks "Invite over the internet".
+   - The friend opens "Join a friend", then the internet option. Each of you gets a code.
+   - Send each other your codes, paste them in, and you connect.
+   Codes contain your internet address, so only share them with friends. A few very strict networks
+   (some schools and phone hotspots) can still block it. Everyone needs version 3.1 or newer.
 CONTROLS
 WASD move        Shift run          Ctrl or C crouch    Space jump
 E use            Shift+E latch a door from inside, push or pull furniture, climb out
@@ -23,8 +26,21 @@ Tab inventory and crafting            G drop             1-6 hotbar
 F flashlight     R reload, clear a jam                  M map       J journal
 T type to people nearby               Y hold to speak to them
 V radio (answers when it rings)       N mute or unmute your radio
+L health         K orders for companions
 P scores         F4 admin view (host) F3 speed           F11 fullscreen
 Esc menu, settings and field guide
+
+YOUR BODY
+Press L. Every part of you can be bruised, cut, burned or broken. Bandage bleeding, disinfect, stitch deep
+wounds, splint broken bones. Change dirty bandages. Bad legs slow you, bad arms ruin your swing.
+The icons on the right are moodles: tired, hungry, panicked, in pain, drunk, well fed, rested and more.
+Red ones hurt you, green ones help. Open the inventory to read what each one does.
+
+WINDOWS, LADDERS AND ATTICS
+Broken windows still have glass in them. E clears it (quieter crouched). Space climbs through anyway, and
+you may get cut. You can jump out of a window at any height. Your legs will pay for it.
+E climbs a ladder. Shift+E pulls an attic ladder up behind you, and nothing can follow.
+Some buildings have a ladder up to the roof.
 
 BARRICADES (windows, doors and holes)
 Wood      boards from planks and nails. Cheap.
@@ -53,15 +69,32 @@ Shift+E with a weapon    hand it over
 Shift+E without one      make the spot where you stand their place to sleep
 You can also say "follow me", "wait here" or "sleep here".
 Keep food in a chest or fridge near where they sleep. Hungry people leave.
-Neighbors only copy you or call you closer. Speech is understood on your own PC by Windows, in English.
+Press K for orders: follow, wait, guard, patrol, search for supplies, attack, hold fire, fire at will,
+ride with me, this is your home. Aim at one companion first to talk to only them. You can also just say it.
+Not everyone is honest. Some people hiding in houses are mimics, some are only scared. Some you meet on
+the road will join, some will say no, and some will rob you or turn on you later.
+Soldiers and police guard their posts. Touch their things and you get a warning, then they shoot.
+Neighbors copy you or make up a story that does not add up. Ask questions. Speech is understood on your own PC by Windows, in English.
 Nothing is sent anywhere.
 
 GUNS
 Everything hears a gunshot. Guns get dirty, and dirty guns jam: press R. Hold a cleaning kit and click
 to clean your dirtiest gun. Hold a suppressor and click to fit it. It burns out in the end.
 
-FARM, WATER AND POWER
-Plant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, so build a scarecrow.
+BIKES, CARS AND BALLOONS (new counties have them parked around)
+Bike       quiet and free. E gets on and off.
+Car        most need a battery, engine parts, tires or fuel. A few run fine. Loud. F is the lights.
+Balloon    hold Space to burn gas and climb. Let go to sink. You go where the wind goes.
+Gas pumps  fill a car, a balloon or a fuel can until they run dry for good. After that, build a still: mash of
+           crops, berries or rotten food, then 2 planks to heat it.
+
+POWER, WATER AND BROADCASTS
+City power lasts about a week, then it is gone. Lights, TVs and stoves go with it. The taps run
+brown for a day or two on what is left in the water towers, then stop.
+Radios that are on, car radios and powered TVs carry emergency broadcasts: a helicopter that drags
+every monster along its path, herds, storms, red nights, airstrikes, lost convoys.
+
+FARM, WATER AND POWERPlant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, so build a scarecrow.
 Rain catchers, tanks and pumps hold water. Join them with garden hose: hold it, click one, click the other.
 Generators, solar panels and turbines make power. Join things with cable the same way.
 A sprinkler with water and power looks after the crops by itself.
@@ -72,8 +105,11 @@ Sprouts are where they come from: a bud, then a mouth, then a sac. On the third 
 Kill them early. Survivors of the night mutate and get bigger. Animals get infected too: orange eyes
 mean run. The eye on screen shows how close something is to noticing you.
 
-REGIONS, EASIEST FIRST
-Larkfield      mild, berries
+WORTH FINDING
+Gun stores (locked, barred, alarmed), sheriff and police stations, hospitals and clinics, fire stations,
+checkpoints and army camps. Prepper houses are boarded up solid, loud to break into, and packed.
+
+REGIONS, EASIEST FIRSTLarkfield      mild, berries
 Marrow Woods   pines, quiet
 Sump Marsh     foggy, the water soaks you and makes you ill
 The Barrens    hot days, freezing nights, no rain. Cactus is a drink.
