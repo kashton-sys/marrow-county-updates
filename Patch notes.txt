@@ -1,3 +1,21 @@
+VERSION 3.3.0
+
+NEW PLAYERS
+- "Learn to play (5 minutes)" on the main menu. One house, one evening: walk, search, eat, board up and hide. Backspace skips a step.
+- A list of all the controls on the left of the screen. F1 hides it and brings it back.
+
+FRIENDS
+- Talk out loud with your own microphone. Hold U. You get quieter with distance and muffled through walls, and monsters hear you.
+- Walkie-talkie: hold O. Everyone already carries one and it needs no batteries. It crackles in storms, and something else out there may use it with your voice.
+- Point at things: tap Z and friends see a marker. Hold Z for hand signs: hi, stop, be quiet, run and help.
+
+YOUR WAY
+- Sandbox screen for new counties: monsters, loot, length of the day, when the power dies, how cold it is, and if friends can hurt each other.
+- Change any key. Settings, then "Keys, controller, voice".
+- Xbox style controllers work, with pictures of the buttons on screen.
+
+Everyone needs 3.3 to talk, point and see hand signs. Friends on 3.2 can still join.
+
 VERSION 3.2.0
 
 YOUR CHARACTER
