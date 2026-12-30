@@ -1,11 +1,16 @@
 MARROW-UPDATE 1
-version=3.0.1
-file=3ebe01d77c9552151e14e1efa51ece580adc5d262600033eb73b0602a280d07f|4823|How to play.txt
-file=93edae97d71bf51bc01427ceb94c1a8bf371c46a1437ca12333633fe3c891439|704512|Marrow County.exe
-file=d49a871a48455b3ccab4a33e607eec26e2e0880e17d1f52ace71719935436673|109056|Marrow Launcher.exe
-file=ec52831ecf67d20dc837caf4640b9a85fb2f39000e1b9d4e756d9254d074d3f4|2289|Patch notes.txt
-file=892bef45a1a5205bfddb7849303ee13093d77185b84931419c334a38bc035672|5|version.txt
+version=3.0.2
+file=3f43c5579cd3ebee02f3526fc797b42309835fc47104c26ec626dfd56bb1af93|4834|How to play.txt
+file=ee695f4507ba2dee0fa118a79024da59d1584492e144a57754beee48812409fb|704512|Marrow County.exe
+file=7b12674521db144c23ac95ba6da6e0a54a9facb4a093ead007f257058308e848|109568|Marrow Launcher.exe
+file=71c3d71f4f5cc2108d984c34a67aaff09f5315ad4b26f5e49878d1de3d12913e|2362|Patch notes.txt
+file=757e22f369dffc928e2dd522ad8e016be49416267acf8a82afd3dbc3e920700c|5|version.txt
 notes:
+VERSION 3.0.2
+
+- The game and launcher now say who made them: kashkfc.
+
+
 VERSION 3.0.1
 
 - The launcher now gets updates online.
