@@ -1,3 +1,8 @@
+VERSION 3.0.2
+
+- The game and launcher now say who made them: kashkfc.
+
+
 VERSION 3.0.1
 
 - The launcher now gets updates online.
