@@ -19,11 +19,28 @@ PLAYING WITH FRIENDS
    If a name does not work, both of you can pick "Use long codes instead" and swap codes. A few very
    strict networks (some schools and phone hotspots) can block both. Names need version 3.1.1 or newer.
 
+NEW HERE?
+Pick "Learn to play (5 minutes)" on the main menu. In a county, F1 shows or hides the list of all controls.
+
+TALKING WITH FRIENDS (everyone needs version 3.3 or newer)
+Hold U       talk with your own microphone. Quieter with distance, muffled through walls. Monsters hear you.
+Hold O       walkie-talkie, for friends who are far away. Everyone has one, no batteries. Storms make it crackle.
+             If your radio is unmuted (N), monsters near you hear it too. Not every voice on it is a friend.
+Tap Z        point at something. Friends see a marker.
+Hold Z       hand signs: hi, stop, be quiet, run, help. Silent.
+Your voice goes from your PC to the host and on to your friends, nowhere else, and is never saved to a file. The host's
+game keeps the last few seconds of walkie-talkie talk while it runs. Settings, "Keys, controller, voice"
+has the volume, and can turn talking off or keep the microphone open all the time.
+
+SANDBOX
+When you start a new county, "Sandbox" next to the start button sets monsters, loot, length of the day, when
+the power dies, how cold it is, and if friends can hurt each other. It can't be changed later.
+
 YOUR CHARACTER
 Pick "Your character" on the main menu, or press Esc in a county. Choose a ready-made outfit, or every piece
 and colour yourself. You can save four outfits. Friends see your clothes if they have version 3.2 or newer.
 
-CONTROLS
+CONTROLS (these are the usual keys, change them in Settings, "Keys, controller, voice")
 WASD move        Shift run          Ctrl or C crouch    Space jump
 E use            Shift+E latch a door from inside, push or pull furniture, climb out
 Left click hit or use                 X take down (curtains, boards, your builds)
@@ -36,7 +53,10 @@ T type to people nearby               Y hold to speak to them
 V radio (answers when it rings)       N mute or unmute your radio
 L health         K orders for companions
 P scores         F4 admin view (host) F3 speed           F11 fullscreen
+F1 list of controls                   Z point, hold for hand signs
+U hold to talk to friends             O hold for the walkie-talkie
 Esc menu, settings and field guide
+Xbox style controllers work too. The buttons are shown on screen as soon as you use one.
 
 YOUR BODY
 Press L. Every part of you can be bruised, cut, burned or broken. Bandage bleeding, disinfect, stitch deep
@@ -102,7 +122,8 @@ brown for a day or two on what is left in the water towers, then stop.
 Radios that are on, car radios and powered TVs carry emergency broadcasts: a helicopter that drags
 every monster along its path, herds, storms, red nights, airstrikes, lost convoys.
 
-FARM, WATER AND POWERPlant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, so build a scarecrow.
+FARM, WATER AND POWER
+Plant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, so build a scarecrow.
 Rain catchers, tanks and pumps hold water. Join them with garden hose: hold it, click one, click the other.
 Generators, solar panels and turbines make power. Join things with cable the same way.
 A sprinkler with water and power looks after the crops by itself.
@@ -117,7 +138,8 @@ WORTH FINDING
 Gun stores (locked, barred, alarmed), sheriff and police stations, hospitals and clinics, fire stations,
 checkpoints and army camps. Prepper houses are boarded up solid, loud to break into, and packed.
 
-REGIONS, EASIEST FIRSTLarkfield      mild, berries
+REGIONS, EASIEST FIRST
+Larkfield      mild, berries
 Marrow Woods   pines, quiet
 Sump Marsh     foggy, the water soaks you and makes you ill
 The Barrens    hot days, freezing nights, no rain. Cactus is a drink.
