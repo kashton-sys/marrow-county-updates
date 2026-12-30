@@ -1,4 +1,5 @@
 MARROW COUNTY
+by kashkfc
 
 Start "Marrow Launcher.exe" and press Play. Keep the "sounds" folder next to it.
 New places only exist in a NEW county. Older saves still open, with their old map.
