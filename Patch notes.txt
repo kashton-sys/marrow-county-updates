@@ -1,0 +1,44 @@
+VERSION 3.0.1
+
+- The launcher now gets updates online.
+
+
+VERSION 3.0
+
+Start a NEW county to see the new places. Your old counties still open, with their old map. Hives and extra survivors show up in old counties too.
+
+THE COUNTY
+- Every county now has a coast with a harbor, a river with a waterfall, a lake and beaver dams, an army base and an airfield.
+- Poor, ordinary and rich streets. Rich homes are bigger, locked and curtained. Poor ones have broken windows. Rich city blocks have towers.
+- Rich homes and some shops have alarms. Opening the door gives you 20 seconds to reach the box and cut the right wire with a knife or crowbar. Breaking a window sets it off at once.
+- You sometimes wake up next to water.
+
+HIVES
+- Two hives start in the city, more can start elsewhere. They grow every day and spread to new buildings.
+- The sky is red above every hive and you can see it from across the city. The map shows them.
+- Break or burn the heart to kill a hive. Hurting it wakes everything nearby.
+
+PEOPLE
+- 38 survivors at the start instead of 16. They get rarer as days pass but never disappear.
+- Help them, arm them and ask them to join you, up to four at a time. They follow you, fight beside you, sleep where you tell them and bring supplies home. Keep food in a chest near their bed or they leave.
+
+GUNS
+- Hand weapons are common. Guns are rare outside army bases and police lockers.
+- Guns get dirty and jam. Press R to clear a jam and use a cleaning kit to fix the gun.
+- Suppressors can be found or made. New: hunting rifle, machete, steel pipe.
+
+MONSTERS
+- New, nastier looks for the hostile ones.
+- They climb through windows with their own animations and push curtains open or tear them down.
+- They no longer poke through walls.
+- They can break holes in walls. Small ones fit through, big ones don't. Patch holes with 2 planks and 4 nails.
+
+YOUR BASE
+- Farming, water tanks, pumps, purifiers, sprinklers, generators, solar panels, wind turbines, batteries, wiring, lights and a fridge.
+- Light gives you away. Anything with eyes can see a lit window, so close the curtains.
+- You can climb through low windows. You might knock something over.
+
+THE REST
+- This launcher.
+- Faster drawing. Things you can't see are skipped.
+- The crafting list fits on the screen again.
