@@ -1,3 +1,42 @@
+VERSION 3.1
+
+Everyone who plays together needs 3.1. Start a NEW county to see the new map, houses and buildings. Old counties still open with their old map.
+
+FRIENDS
+- Join over the internet without a VPN or router setup. Host a county, press Esc, pick "Invite over the internet" and swap codes.
+- You no longer bump into friends or companions.
+
+THE COUNTY
+- The map is more than twice the size, with more towns, small villages and loners in the woods.
+- Houses have proper rooms, furniture that fits them, and real attics you can hide in. Pull the ladder up behind you.
+- Ladders up to roofs. New buildings: gun stores, sheriff and police stations, hospitals, clinics, fire stations, schools, churches, banks, diners, gas stations, a library and a city hall.
+- Checkpoints and army camps, with soldiers and police who guard them.
+- Prepper houses: rare, boarded up, loud to break into and full of good loot.
+- A real sky with sun, moon, stars, clouds and red light over the hives. Water ripples, grass sways, street lamps glow.
+
+GETTING AROUND
+- Bikes, cars you can repair or find running, and hot air balloons. Fuel comes from gas pumps until they run dry, then from your own still.
+
+POWER, WATER AND BROADCASTS
+- City power fails after about a week. The taps go brown, then dry.
+- Radios, car radios and powered TVs carry warnings: a helicopter that draws every monster along its path, herds, storms, airstrikes and lost convoys.
+
+YOUR BODY
+- Injuries on each part of the body, with bandages, stitches, splints and infection. Press L.
+- 29 moodles that help or hurt you.
+
+PEOPLE AND MONSTERS
+- Survivors and mimics hold real conversations, by typing or by voice. Voice understanding is rebuilt.
+- People hide in houses and walk the roads. Some join, some refuse, some rob or betray you, some are not people.
+- Ten orders for companions. Press K, or just say them.
+- Every sound effect is new, and people speak out loud.
+
+WINDOWS AND ALARMS
+- Broken windows still have glass. Clear it, or risk a cut. You can jump out at any height.
+- Furniture under a window no longer blocks you.
+- Fewer houses have alarms, and alarms stop by themselves.
+- You can no longer see through walls in tall buildings.
+
 VERSION 3.0.3
 
 - The launcher has a button that puts a shortcut on your desktop.
