@@ -1,11 +1,18 @@
 MARROW-UPDATE 1
-version=3.1.0
-file=581abdf96f4adad718fdf62fea948a6b5738483b48e09a80d12b34bd52034e99|7686|How to play.txt
-file=89626b39139bc1491ef973755e25c8c229c966f088c03b5ebd1f23e0834097d7|1006592|Marrow County.exe
-file=bd2b0f38bf39c12a051ca7dc226b99199b6727a59c94c6ad7f82f5c9006d54c3|112128|Marrow Launcher.exe
-file=1e04ec1f7cfdfa491e8dd87e1e2269a326f37685b44b5401fd29124c1697f33a|4838|Patch notes.txt
-file=84e4509524fd99960badbac55254afcea330d7a10eabd6a5f1dcb45fc38c3f40|5|version.txt
+version=3.1.1
+file=89506caa8fd432ae9945451d2a13d8b427d5ccfea55c0871c475060ef9caf4ff|8073|How to play.txt
+file=d1875c5b0d4aa87b7c91e4c4924a60bebfff48db5a617972fead83015b56c892|1022976|Marrow County.exe
+file=b42fe0bf274dbeb27adb5a825a9f23ab8984e861f86e76461714de7dde5ef1c4|112128|Marrow Launcher.exe
+file=d16a71b08503d9ff9c443839849c84236508bfc6ea1b2c01f350bef3d5b5e95a|5254|Patch notes.txt
+file=11b66d3032607cb6df8b0a8470a6856bdcb631ef3fafd9397b6bc8db6b6d19b2|5|version.txt
 notes:
+VERSION 3.1.1
+
+- Invite friends with a name you pick instead of a long code. Host a county, press Esc, pick "Invite over the internet", type a name and press Open. Friends type that name under "Join a friend".
+- You only set the name once. It opens by itself the next time you host.
+- The long codes are still there if a name does not work.
+- Fixed a crash when you left a county while it was still loading.
+
 VERSION 3.1
 
 Everyone who plays together needs 3.1. Start a NEW county to see the new map, houses and buildings. Old counties still open with their old map.
