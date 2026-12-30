@@ -1,0 +1,86 @@
+MARROW COUNTY
+
+Start "Marrow Launcher.exe" and press Play. Keep the "sounds" folder next to it.
+New places only exist in a NEW county. Older saves still open, with their old map.
+
+PLAYING WITH FRIENDS
+1. Everyone needs the same version. The launcher's "Make a copy for a friend" makes a zip to send.
+2. One person picks "Host for friends". If Windows asks, allow it on private networks.
+3. Same house or Wi-Fi: friends pick "Join a friend" and choose the game from the list,
+   or type the address shown in the host's Esc menu.
+4. Over the internet: the host forwards TCP port 27420 on their router and gives out their public
+   address, or everyone uses the same VPN tool.
+
+CONTROLS
+WASD move        Shift run          Ctrl or C crouch    Space jump
+E use            Shift+E latch a door from inside, push or pull furniture, climb out
+Left click hit or use                 X take down (curtains, boards, your builds)
+B build (hammer in hand), wheel to choose, click to place, R to turn
+Q block the window or door you look at with furniture from the same room
+H hide in a wardrobe or locker, or under a bed
+Tab inventory and crafting            G drop             1-6 hotbar
+F flashlight     R reload, clear a jam                  M map       J journal
+T type to people nearby               Y hold to speak to them
+V radio (answers when it rings)       N mute or unmute your radio
+P scores         F4 admin view (host) F3 speed           F11 fullscreen
+Esc menu, settings and field guide
+
+BARRICADES (windows, doors and holes)
+Wood      boards from planks and nails. Cheap.
+Metal     sheets from 2 plates and 4 nails. Tougher. Two sheets cover the whole opening.
+Cabinet   stand near one and press Q, or build a tall cabinet. Push it with Shift+E.
+Holes     monsters can break through walls. Small ones fit through the hole. Press E to patch it.
+The top right corner says how many openings can be seen through. Curtains (3 cloth) and rags
+(2 cloth) hide you. Something climbing in pushes them open or tears them down.
+
+ALARMS
+Rich homes and some shops have one. Open the door and you have 20 seconds to reach the box near the
+front door. Hold E with a knife or crowbar on you to cut a wire. Scavenging skill helps. Smash the box
+and it rings for a short while, then dies. Broken windows set it off at once.
+
+HIVES
+Look for red sky. A hive grows every day and sends things out. Kill the heart inside with an axe,
+a gun or fire. Hitting it wakes the whole house.
+
+PEOPLE
+Real survivors ask who you are. Answer with T, or hold Y and speak. Be decent. To win someone over,
+treat their wounds, bring food, or hand them a weapon with Shift+E. Then ask them to join you.
+E                        tell them to wait or follow
+E with food or bandages  feed or treat them
+E with ammunition        give it to them, if it fits their gun
+Shift+E with a weapon    hand it over
+Shift+E without one      make the spot where you stand their place to sleep
+You can also say "follow me", "wait here" or "sleep here".
+Keep food in a chest or fridge near where they sleep. Hungry people leave.
+Neighbors only copy you or call you closer. Speech is understood on your own PC by Windows, in English.
+Nothing is sent anywhere.
+
+GUNS
+Everything hears a gunshot. Guns get dirty, and dirty guns jam: press R. Hold a cleaning kit and click
+to clean your dirtiest gun. Hold a suppressor and click to fit it. It burns out in the end.
+
+FARM, WATER AND POWER
+Plant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, so build a scarecrow.
+Rain catchers, tanks and pumps hold water. Join them with garden hose: hold it, click one, click the other.
+Generators, solar panels and turbines make power. Join things with cable the same way.
+A sprinkler with water and power looks after the crops by itself.
+Lit windows can be seen from outside. So can your flashlight. Close the curtains.
+
+MONSTERS
+Sprouts are where they come from: a bud, then a mouth, then a sac. On the third night it hatches.
+Kill them early. Survivors of the night mutate and get bigger. Animals get infected too: orange eyes
+mean run. The eye on screen shows how close something is to noticing you.
+
+REGIONS, EASIEST FIRST
+Larkfield      mild, berries
+Marrow Woods   pines, quiet
+Sump Marsh     foggy, the water soaks you and makes you ill
+The Barrens    hot days, freezing nights, no rain. Cactus is a drink.
+Cinder Woods   ash gets in your lungs outdoors
+Whitefell      freezing. Wear a coat, stay near fire, keep dry.
+
+CIRNO
+She lives in Whitefell and is not with the monsters. She shows off until you call her a baka, hit
+her or crowd her. Then come the spell cards: Icicle Fall (stand right in front of her), Perfect
+Freeze and Diamond Blizzard. Beat her, or tell her she is the strongest.
+Turn her off in Goofy settings. In multiplayer the host's setting counts.
