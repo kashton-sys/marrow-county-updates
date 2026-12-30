@@ -1,11 +1,58 @@
 MARROW-UPDATE 1
-version=3.4.0
-file=0d3a8c595e081ccee6e656a732792e336c8ef9ea6119d79d68d6d1222df5c880|11211|How to play.txt
-file=d030d05cc2e809942572a2f96acc5a3aca9f14927dc90f080fa12e1d011988bc|1259520|Marrow County.exe
+version=3.5.0
+file=e35f72d290e50f13d68c77f9e65da890d593a177daea4d22b2040eaf4c2f8607|12729|How to play.txt
+file=d7310da3f281973f8eb3bc74ff95fd8d8bcc3c4999fba5eaba88677632659f27|1337856|Marrow County.exe
 file=4a0588191abd36055b43d20b114a032ec087e6a0c0d0e08e133298b4b26efed5|112128|Marrow Launcher.exe
-file=0f24f466208d24d86c5040e58a967fe36325c45c7b7204142e688cda8c2667be|8569|Patch notes.txt
-file=1ec5554278285c6a62a49f623a23277f39517fd3ad1271b80c85d3c126b86580|5|version.txt
+file=e219693e51dc338233e30c64b3eb45a67b66ec553843c82a1c053051a3d974ff|11045|Patch notes.txt
+file=552f154f722f0e1db8b25e81a3fee0ffa3e9b7a0527c4dc2d79759bd17feacb5|5|version.txt
 notes:
+VERSION 3.5.0
+
+EVERYONE NEEDS 3.5 TO PLAY TOGETHER. Older versions can't join.
+
+LIGHT UP THE NIGHT
+- Craft a torch from 1 plank and 1 cloth, anywhere. Press F to light it in your hand. No batteries, no lighter.
+- A lit torch burns what you hit, keeps you a little warm and lights campfires. Rain burns it faster.
+- Lanterns and new candles can be lit in your hand too. Build standing torches, fire barrels and candles at home.
+- Light keeps some things away and lets others see you from far off.
+
+FLASHLIGHT
+- It was never broken, only out of batteries. F now puts in spare ones, or lights a torch if you have none.
+- You get a warning when it runs low, batteries last longer, and you can craft them at a workbench.
+
+ARMOR
+- Four armor slots next to your bag: head, body, arms and legs. Twelve pieces to craft or find.
+- Armor stops damage and makes wounds smaller. It wears out. Mend it with tape or scrap. Everyone can see it on you.
+- A padded vest now has to be worn. In old saves it is put on for you.
+
+BAGS, BELTS AND HOLSTERS
+- A hiking pack doubles your space, from 24 to 48. School bags hold 12 more. Tool belts and pistol holsters too.
+- Everyone can see them on you, and the big weapon on your back.
+
+NEW THINGS
+- Find a katana, sledgehammer, frying pan, trail mix and canned coffee. Brew berry tea. 17 new recipes.
+
+EMOTES AND DANCES
+- Hold Z and scroll for ten of them, from a clap to a chicken dance and air guitar. Loud ones bring monsters.
+
+SCARS AND LOST LIMBS
+- Friends see your real wounds, bandages and scars. Pick tattoos on the Body page of "Your character".
+- You can cut off a badly infected arm or leg on the health page (L), and make a wooden one at a bench.
+
+TALKING OUT LOUD
+- Talking to people in the game with your microphone is gone. It misheard too much. Press E on them, or type, as before.
+- Your microphone still works for friends, and monsters hear how loud you are, also when you play alone. They hear noise, not words.
+
+SMOOTHER
+- Cities draw less that you can't see, so looking over one from high up runs better.
+
+MIRRORS
+- Mirrors over washbasins and on some dressers work, also in old counties. Look long enough and you may not be alone.
+- A mimic can't hide its real face from a mirror.
+
+FIXED
+- Trees no longer grow through the walls of houses.
+- Monsters no longer appear in attics, get stuck there or poke out through the roof.
 VERSION 3.4.0
 
 EVERYONE NEEDS 3.4 TO PLAY TOGETHER. Older versions can't join.
