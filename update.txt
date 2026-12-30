@@ -1,11 +1,35 @@
 MARROW-UPDATE 1
-version=3.3.0
-file=5e91ed4359b56bb98019bb574c4514d3305ce01b481360c1293257d40d2e151e|9787|How to play.txt
-file=bc7f360def764fcd3406d01c9371860be455650d9ac22fd745674512e9a15363|1173504|Marrow County.exe
-file=42183527e90bfd2b4338e816fe6086b12f8ad767a0ff392ff2afda84f1e3ed53|112128|Marrow Launcher.exe
-file=721aca92af6392aab2a1fb94d2631f68e294a49b32dd0daba5d94fce1db905fc|7240|Patch notes.txt
-file=6d26216726e266ff1daf5b180ec76344713a16633229e36606dc12acd465032c|5|version.txt
+version=3.4.0
+file=0d3a8c595e081ccee6e656a732792e336c8ef9ea6119d79d68d6d1222df5c880|11211|How to play.txt
+file=d030d05cc2e809942572a2f96acc5a3aca9f14927dc90f080fa12e1d011988bc|1259520|Marrow County.exe
+file=4a0588191abd36055b43d20b114a032ec087e6a0c0d0e08e133298b4b26efed5|112128|Marrow Launcher.exe
+file=0f24f466208d24d86c5040e58a967fe36325c45c7b7204142e688cda8c2667be|8569|Patch notes.txt
+file=1ec5554278285c6a62a49f623a23277f39517fd3ad1271b80c85d3c126b86580|5|version.txt
 notes:
+VERSION 3.4.0
+
+EVERYONE NEEDS 3.4 TO PLAY TOGETHER. Older versions can't join.
+
+MOUNTAINS (new counties only)
+- Big mountains you can climb, with snow on top and a small camp at the peak. You see them from far away.
+- Going up is slower, it gets colder with height, and nobody sees through a mountain. You can only build on flat spots.
+
+CLOTHES THAT MATTER
+- Clothes can be warm, waterproof, padded, quiet or loud. "Your character" says what each one does.
+- They get dirty, bloody and torn, and everyone can see it. Blood smells, dirt gets in wounds, holes let in the cold.
+- Wash at a sink, tub, washing machine, pond or river. Sew with cloth and a needle, or cloth and tape.
+- Ten special pieces to find or earn. Once yours, they are yours in every county.
+
+WHO YOU WERE
+- Ten old jobs, plus good and bad traits. Each job is good at something and starts with a useful item.
+- Skills give you a special move at level 5 and level 10.
+
+WEATHER
+- Floods, tornadoes, thick fog, dry lightning, ash storms and blizzards, each only where it fits. Set how often on the Sandbox screen.
+
+HOST MENU
+- F2 opens it. F5 flies, F6 walks through walls. Spawn items, creatures, cars and whole buildings, or change the time and weather.
+- You choose which friends may use it. It is off for everyone until you turn it on.
 VERSION 3.3.0
 
 NEW PLAYERS
