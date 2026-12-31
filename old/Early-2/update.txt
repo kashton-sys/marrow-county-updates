@@ -1,0 +1,7 @@
+MARROW-UPDATE 1
+version=Early 2
+file=68d72d619e3182ba3b99a29696816025290904453b3f9b17a3bbc9624eca3012|2962|How to play.txt
+file=4c0ccceef3c8b7f94638969c94e5e2444db279f7914b3d5c0431da80041dc93f|460288|Marrow County.exe
+file=01a9c172405a224c3f3bd88741aca5ccb8dd829ac274c85d124c59e115e9e02a|7|version.txt
+notes:
+Regions, hills, proper rooms and Cirno
