@@ -1,3 +1,36 @@
+VERSION 3.8.0
+
+EVERYONE NEEDS 3.8 TO PLAY TOGETHER. Older versions can't join.
+Everything here works in the counties you already have.
+
+EVERYTHING LOOKS BETTER
+- People, animals and monsters have better faces, hands, clothes, fur, teeth and veins.
+- Furniture, cars, plants and trees have the small parts you would expect: handles, drawers, number plates, wipers, loose leaves, roots, ropes and more.
+- About 50 things that used to be a plain parcel, box or can in your hand now look like what they are: nails, tape, tires, helmets, vests, backpacks, seed packets.
+- The smallest parts only show up close, so the game stays as fast as before.
+- Fixed: the electric fridge and the scarecrow's coat were drawn about a meter from where they stand.
+
+HOUSES
+- Real staircases: painted steps with wooden treads, a handrail and banister posts. They used to be one solid block.
+- The hole the stairs come up through has a railing, so you no longer walk off the edge upstairs.
+- Rooms have skirting boards along the floor and a trim along the ceiling.
+- Clean plaster walls instead of squiggly cracks and brown stains.
+
+THE KNOCK
+- Some nights somebody knocks while you are inside. You choose if you open.
+- It can be a survivor who shares what they have, something that only looks like a person, a bag left on the step, or nobody.
+- Leave the door shut and they give up in the end.
+
+THE COLLECTOR
+- It creeps up behind you and takes one thing from your bag. It never hurts you, and never takes what is in your hand.
+- Listen for keys. It hates being looked at, and hitting it makes it drop what it took.
+- Locked or boarded doors keep it out.
+- It keeps everything on shelves in one house in the county. When it robs you, you are told which way that house is.
+
+SOUND
+- Settings has a new page, "Sound, songs", with separate volumes for music, your own songs, monsters, rain and wind, people talking and friends' voices.
+- Your Touhou songs are listed there. Play one, pause, skip, and choose where each song belongs: anywhere, main menu, in a county, Cirno's fight, game over, or never.
+
 VERSION 3.7.0
 
 EVERYONE NEEDS 3.7 TO PLAY TOGETHER. Older versions can't join.
