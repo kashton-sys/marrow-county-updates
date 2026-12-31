@@ -160,6 +160,15 @@ It can only stand being close to you for so long. Food, a gift, or the stop sign
 alone and turning your back make it worse. Once it drops the act it sprints, blocks, dodges and begs.
 With friends, one may look like a friend who is far away.
 
+THE KNOCK
+Some nights somebody knocks while you are inside. Open the door or leave it shut.
+It may be a survivor with things to share, a mimic, a bag on the step, or nobody.
+
+THE COLLECTOR
+Keys jingling behind you? Turn around. It takes one thing and runs, but it never hurts you.
+Look at it and it leaves. Hit it and it drops what it took. Locked doors keep it out.
+Everything it takes is on shelves in one house. You are told which way when it robs you.
+
 FIGHTING
 Block at the last moment to stun what hits you. A knife from behind, crouched, kills quietly.
 Weapons wear out: hold a whetstone and click to sharpen, and hold a scope, gun light or bigger magazine and click to fit it.
@@ -252,6 +261,10 @@ Only you hear them. They are never sent to friends or uploaded.
 
 Cirno is from Touhou Project by ZUN (Team Shanghai Alice). This game is a fan work and not official.
 Turn her off in Goofy settings. In multiplayer the host's setting counts.
+
+SOUND AND SONGS
+Settings, then "Sound, songs". Each kind of sound has its own volume.
+Your own Touhou songs are listed there too: play, pause, skip, and choose where each one belongs.
 
 ERROR CODES
 When something goes wrong the game or the launcher shows a code. Find it here, or read it out to whoever helps you.
