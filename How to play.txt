@@ -89,6 +89,19 @@ At home   build a standing torch, fire barrel or candle. E adds cloth or a plank
           You can cook on a fire barrel, and rain does not stop it.
 Batteries for the flashlight can be found, or made at a workbench. Light also shows monsters where you are.
 
+SMELL
+The "Smell" row shows how strongly you smell and where the wind takes it. Red is blood, white is food.
+Gristlings hunt blood. Infected animals follow every smell. Food only makes them come and look.
+Smoke from a campfire next to you, wet clothes and rain cover it up.
+Lodgers smell meat and blood from close by. They only hunt you if they see you, and lose you when you get out of sight.
+Meat bait: 1 raw meat makes two, 2 rotten food make one. Throw it and they eat that instead of you.
+
+CAMPFIRE STORIES
+Sit by a lit campfire or fire barrel (hold Z, Sit) to hear what happened to each of you that day. Good for your spirits.
+
+COLLECTIONS
+Find records, trading cards, garden gnomes, fridge magnets and old photos. Build a collector's shelf against a wall.
+E puts up what you carry, Shift+E takes the last one down. Twelve of each make a set.
 ARMOR
 Four slots next to your bag: head, body, arms, legs. Right-click a piece in your bag to put it on, or drag it there.
 Click a worn piece to take it off. Right-click it to mend it with tape or scrap. Metal is stronger but louder.
@@ -237,6 +250,15 @@ MONSTERS
 Sprouts are where they come from: a bud, then a mouth, then a sac. On the third night it hatches.
 Kill them early. Survivors of the night mutate and get bigger. Animals get infected too: orange eyes
 mean run. The eye on screen shows how close something is to noticing you.
+Wader      in deep water. Use the bridge.
+Hanger     in trees. Listen for creaking, look up, walk around.
+Shepherd   follows you. Never run while it is near. Walk at it and it backs off.
+Choir      three singers in a ring. Harmless, but their scream calls others. Go around, quietly.
+Lampmoth   drinks your flashlight. Switch it off or swat it.
+
+RIVERS AND LAKES
+The middle is deep. Swimming is slow, tires you and soaks you, and you cannot run or crouch in it.
+Bridges are safer. You can also swim under them.
 
 WORTH FINDING
 Gun stores (locked, barred, alarmed), sheriff and police stations, hospitals and clinics, fire stations,
@@ -274,6 +296,7 @@ Turn her off in Goofy settings. In multiplayer the host's setting counts.
 SOUND AND SONGS
 Settings, then "Sound, songs". Each kind of sound has its own volume.
 Your own Touhou songs are listed there too: play, pause, skip, and choose where each one belongs.
+Many sounds are free recordings (CC0) from opengameart.org. Thank you to the people who made them.
 
 ERROR CODES
 When something goes wrong the game or the launcher shows a code. Find it here, or read it out to whoever helps you.
