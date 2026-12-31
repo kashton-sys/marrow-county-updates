@@ -1,12 +1,57 @@
 MARROW-UPDATE 1
-version=3.9.0
-file=f7473cd4acb19e53ad9e5423c30a281784368ac44287ea58506befefb07aef78|21730|How to play.txt
-file=7275eb685a055ff77ffb07db8936da1ec1c288ea31f73d3ca05d351a4f487247|1778176|Marrow County.exe
+version=3.10.0
+file=3f44b798605091b40e397b74f2955039a73020d3eb1edd2458707e52116e9d4a|23212|How to play.txt
+file=0422cdef4ffaae10b66ed7b92fcf810607ad81ffc543ec9e9998a506bbe9b4b4|2925568|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=d7a1d34ee5009d172fb1884caeaa11d58ec7cbbe4082a243cdf395e59ea73401|21481|Patch notes.txt
-file=07332f6810639c13c53ccc9bbe9b3093d73d997994e8146e8f05a04ab39cd0d7|5|version.txt
-file=54c7c5e9467163a684feeb51f351d31e0bdca7dd12213d98e5203ac32d01c969|2392|versions.txt
+file=66249ed935397b7eb0a834600fdf6fad2df6ccc499271b02a946f1cfd7253408|24858|Patch notes.txt
+file=9998bdb5d4bbf4aaee04bd2190661b4069656b8cd5ed8d99a23ff7d457860fa1|6|version.txt
+file=d72a902e75f9b2ddaac81c67d66fd230f9008cc65332e2ba43d075e1425accb0|2565|versions.txt
 notes:
+VERSION 3.10.0
+
+EVERYONE NEEDS 3.10 TO PLAY TOGETHER. Older versions can't join.
+Cities, towns and villages of different sizes only exist in a NEW county. Everything else works in the counties you already have.
+
+FIVE NEW MONSTERS, AND FEWER OF ALL OF THEM
+- About half as many monsters at night, and fewer by day. The new ones take a big share of the places, so you see each old one less often.
+- Wader: lies in rivers and lakes with only the top of its head showing. It grabs whoever swims. It cannot leave the water, and it backs off for a while when you hurt it.
+- Hanger: hangs in trees and drops on whoever walks under it. Listen for a creaking branch, and look up.
+- Shepherd: follows you at a distance with a bell on its crook. Do not run. Walk toward it and it backs off. Hurt it and it comes for you.
+- Choir: three small singers in a ring. They do not hurt you, but come close or make noise and they scream, and other things come.
+- Lampmoth: drinks the battery out of your flashlight. Switch it off for a moment, or swat it.
+
+RIVERS AND BRIDGES
+- Rivers and lakes are deep now, with real banks. In the middle you have to swim: it is slow, it tires you and you get soaked.
+- Bridges have a concrete deck, steel rails and pillars, and you can swim under them. This works in your old counties too.
+
+SOUNDS
+- Real recordings for doors, footsteps, guns, breaking glass and wood, animals, water, rain, wind, fire and more. The rest stay as they were.
+
+LODGERS AND LIGHT
+- Lodgers have to see you now. Looking at one from behind freezes it, but no longer tells it where you are.
+- They lose you when you get out of sight. They look around for a few seconds, then give up.
+- They smell raw meat and blood too, from closer by than Gristlings, and bait works on them. They still freeze when you look.
+- The flashlight gives you away much less, and is seen from about half as far. Shining it straight at a monster's face still wakes it up.
+
+CITIES, TOWNS AND VILLAGES (new counties)
+- No two are the same size. Towns run from a single block to almost a small city, villages from two houses to a long street.
+
+SMELL
+- Blood, raw meat, rotten food and hot food smell now, and the wind carries it. There is a "Smell" row under "Noise" that shows how strong it is and which way it drifts.
+- Blood still makes Gristlings hunt you. Food only makes them come and look. Infected animals follow all of it.
+- Hide it: stand next to a campfire, get wet, or keep the wind blowing away from them. Rain helps.
+- New: meat bait. Make it from raw meat or rotten food and throw it. They leave you alone to eat it, unless you are bleeding.
+- Cooking and fresh kills smell for a while. Don't stay next to them.
+
+CAMPFIRE STORIES
+- Sit down by a lit campfire or fire barrel (hold Z, Sit) and the game tells what really happened to each of you that day.
+- Everybody near the fire hears it, and it lifts your spirits. More so with friends. Once an evening.
+
+COLLECTIONS
+- 60 things to find: records, trading cards, garden gnomes, fridge magnets and old photos, twelve of each. They turn up in shelves, desks, dressers, fridges, cars and crates you have not opened yet.
+- Build a collector's shelf against a wall. E puts up everything new you carry, Shift+E takes the last one down. Everyone can see what is on it.
+- New finds and whole sets give score.
+
 VERSION 3.9.0
 
 EVERYONE NEEDS 3.9 TO PLAY TOGETHER. Older versions can't join.
