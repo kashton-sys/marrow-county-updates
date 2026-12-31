@@ -1,12 +1,45 @@
 MARROW-UPDATE 1
-version=3.7.0
-file=07fb420d03ecf4b97237154e4714b35d4f0bed45332cee8d9397ba1294f27135|20357|How to play.txt
-file=44f48e59a713ff500e4262caaf77284ec2ce583458de9e2c7bcd7fda1d1b984d|1573888|Marrow County.exe
+version=3.8.0
+file=b270e07fd97dac17f6bdd9245ed1bf795d7b6ba654c1de96b6019da5f54076c7|21012|How to play.txt
+file=1304b9b8e35467ec451a7dea0a661b94e6efcfddcac281bcd475641b6322a52b|1725952|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=d698b8847ad0b4d84d805fc90e1cbef3831ec50bd46ae91ecfed8b37647ca602|16978|Patch notes.txt
-file=c6ca5c049c05d2d1c3bca4546cbbc83c2ab0124ee8c160d1e1b4fe39e3fee3ee|5|version.txt
-file=b1e3b6d523b3d3b0979ac67254448b0cff40bbbfa0da13a71c6cbfa167afc928|2033|versions.txt
+file=892240c994e25a72ce8dea3f447c2c46c4884aa332363d412cc35961a239cb8d|19091|Patch notes.txt
+file=da2b77adbd557e6ddeb4d4e49019eb8b75567c055d0a03cd01af5b94f7ee837d|5|version.txt
+file=84d09ee544c091058e0ef1e13f7543bb82939e8251f0265d94dc4b0e4902c5f9|2214|versions.txt
 notes:
+VERSION 3.8.0
+
+EVERYONE NEEDS 3.8 TO PLAY TOGETHER. Older versions can't join.
+Everything here works in the counties you already have.
+
+EVERYTHING LOOKS BETTER
+- People, animals and monsters have better faces, hands, clothes, fur, teeth and veins.
+- Furniture, cars, plants and trees have the small parts you would expect: handles, drawers, number plates, wipers, loose leaves, roots, ropes and more.
+- About 50 things that used to be a plain parcel, box or can in your hand now look like what they are: nails, tape, tires, helmets, vests, backpacks, seed packets.
+- The smallest parts only show up close, so the game stays as fast as before.
+- Fixed: the electric fridge and the scarecrow's coat were drawn about a meter from where they stand.
+
+HOUSES
+- Real staircases: painted steps with wooden treads, a handrail and banister posts. They used to be one solid block.
+- The hole the stairs come up through has a railing, so you no longer walk off the edge upstairs.
+- Rooms have skirting boards along the floor and a trim along the ceiling.
+- Clean plaster walls instead of squiggly cracks and brown stains.
+
+THE KNOCK
+- Some nights somebody knocks while you are inside. You choose if you open.
+- It can be a survivor who shares what they have, something that only looks like a person, a bag left on the step, or nobody.
+- Leave the door shut and they give up in the end.
+
+THE COLLECTOR
+- It creeps up behind you and takes one thing from your bag. It never hurts you, and never takes what is in your hand.
+- Listen for keys. It hates being looked at, and hitting it makes it drop what it took.
+- Locked or boarded doors keep it out.
+- It keeps everything on shelves in one house in the county. When it robs you, you are told which way that house is.
+
+SOUND
+- Settings has a new page, "Sound, songs", with separate volumes for music, your own songs, monsters, rain and wind, people talking and friends' voices.
+- Your Touhou songs are listed there. Play one, pause, skip, and choose where each song belongs: anywhere, main menu, in a county, Cirno's fight, game over, or never.
+
 VERSION 3.7.0
 
 EVERYONE NEEDS 3.7 TO PLAY TOGETHER. Older versions can't join.
