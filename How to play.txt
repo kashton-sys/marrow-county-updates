@@ -4,6 +4,9 @@ by kashkfc
 Start "Marrow Launcher.exe" and press Play. Keep the "sounds" folder next to it.
 New places only exist in a NEW county. Older saves still open, with their old map.
 
+OLD VERSIONS
+"Time capsule" in the launcher plays any old version, with its own saves. Just for fun, not for normal play.
+
 PLAYING WITH FRIENDS
 1. Everyone needs the same version. The launcher's "Make a copy for a friend" makes a zip to send.
 2. One person picks "Host for friends". If Windows asks, allow it on private networks.
@@ -33,6 +36,10 @@ Your voice goes from your PC to the host and on to your friends, nowhere else, a
 game keeps the last few seconds of walkie-talkie talk while it runs. Settings, "Keys, controller, voice"
 has the volume, and can turn talking off or keep the microphone open all the time.
 
+MAP SIZE
+When you start a new county, pick how big it is: 1000, 2000, 3000, 4000 or 5000 meters from edge to edge.
+Small maps load much faster. The size can't be changed later. Friends get the host's map by themselves.
+
 SANDBOX
 When you start a new county, "Sandbox" next to the start button sets monsters, loot, length of the day, when
 the power dies, how cold it is, and if friends can hurt each other. It can't be changed later.
@@ -54,13 +61,15 @@ Ten special pieces are locked until you find or earn them. The Clothes page says
 CONTROLS (these are the usual keys, change them in Settings, "Keys, controller, voice")
 WASD move        Shift run          Ctrl or C crouch    Space jump
 E use            Shift+E latch a door from inside, push or pull furniture, climb out
-Left click hit or use                 X take down (curtains, boards, your builds)
+Left click hit or use (hold for a heavy swing)
+Right click aim a gun, or block with anything else. Click while blocking to shove. Q and E lean.
+                                      X take down (curtains, boards, your builds)
 B build (hammer in hand), wheel to choose, click to place, R to turn
 Q block the window or door you look at with furniture from the same room
 H hide in a wardrobe or locker, or under a bed
-Tab inventory and crafting            G drop             1-6 hotbar
+Tab inventory and crafting            G drop             1-9 and 0 hotbar
 F flashlight, torch, lantern or candle (puts in spare batteries when the flashlight is empty)
-R reload, clear a jam                  M map       J journal
+R reload, clear a jam                  M map (wheel zooms, drag moves it)       J journal
 T type to people nearby
 V radio (answers when it rings)       N mute or unmute your radio
 L health         K orders for companions
@@ -85,7 +94,7 @@ Four slots next to your bag: head, body, arms, legs. Right-click a piece in your
 Click a worn piece to take it off. Right-click it to mend it with tape or scrap. Metal is stronger but louder.
 
 BAGS, BELTS AND HOLSTERS
-Put on a school bag (12 more places), hiking pack (24 more), tool belt or pistol holster. Everyone can see them on you.
+Put on a school bag (20 more places), hiking pack (40 more), tool belt or pistol holster. Everyone can see them on you.
 
 MIRRORS
 Mirrors over washbasins and on some dressers show you, your clothes and your wounds. They show a mimic's real face.
@@ -121,6 +130,10 @@ HIVES
 Look for red sky. A hive grows every day and sends things out. Kill the heart inside with an axe,
 a gun or fire. Hitting it wakes the whole house.
 
+THE KEEPERS
+People in red who worship the hives. Monsters attack them too. Keep some distance from the heart and they stay
+calm. Stand next to it too long, or hurt it, and they attack. Give them raw flesh with E and they pay you.
+
 PEOPLE
 Real survivors ask who you are. Press T to type your answer. Be decent. To win someone over,
 treat their wounds, bring food, or hand them a weapon with Shift+E. Then ask them to join you.
@@ -135,9 +148,21 @@ Press K for orders: follow, wait, guard, patrol, search for supplies, attack, ho
 ride with me, this is your home. Aim at one companion first to talk to only them. You can also just say it.
 Not everyone is honest. Some people hiding in houses are mimics, some are only scared. Some you meet on
 the road will join, some will say no, and some will rob you or turn on you later.
+Anyone who dies drops a bag with their things.
 Soldiers and police guard their posts. Touch their things and you get a warning, then they shoot.
-Neighbors copy you or make up a story that does not add up. Ask questions. Speech is understood on your own PC by Windows, in English.
-Nothing is sent anywhere.
+Your microphone is never used to understand words here. Type to them with T.
+
+MIMICS
+They pretend to be people. They carry things, crouch when you crouch, and copy your signs and dances a moment late.
+Ask questions: their story does not add up. Look one in the face for a few seconds and you may notice something wrong.
+A mimic takes food but never eats it, and never heals, builds, rides or shoots. A mirror shows its real face.
+It can only stand being close to you for so long. Food, a gift, or the stop sign (hold Z) buys time. Night, being
+alone and turning your back make it worse. Once it drops the act it sprints, blocks, dodges and begs.
+With friends, one may look like a friend who is far away.
+
+FIGHTING
+Block at the last moment to stun what hits you. A knife from behind, crouched, kills quietly.
+Weapons wear out: hold a whetstone and click to sharpen, and hold a scope, gun light or bigger magazine and click to fit it.
 
 GUNS
 Everything hears a gunshot. Guns get dirty, and dirty guns jam: press R. Hold a cleaning kit and click
@@ -174,6 +199,22 @@ Generators, solar panels and turbines make power. Join things with cable the sam
 A sprinkler with water and power looks after the crops by itself.
 Lit windows can be seen from outside. So can your flashlight. Close the curtains.
 
+FARM ANIMALS AND HORSES (new counties)
+Cow       milk it with an empty bottle, once a day.      Sheep  shear it with a knife for cloth.
+Hen       fed hens lay eggs in a hen house nearby.       Pig    meat.
+Trough    fill it with hay. In winter, snow covers the grass and animals starve without it.
+Horse     hold hay, corn, carrots or berries and press E until it trusts you. Then E rides it.
+          Shift+E puts a saddle on, or tells it to stay or follow.
+Carriage  stand by one with a tame horse close by and press E.
+
+FISHING
+Hold a rod, face water and click. When the float goes under, click again. Worms or a lure in your bag help a lot.
+Fish trap build it in water with a hammer (B) and press E to bait it. Come back in a few hours.
+
+SEASONS
+Spring, summer, autumn, winter. In winter nothing grows, ponds freeze and the cold stays. Store food in autumn.
+The dry country is freezing at night all year.
+
 MONSTERS
 Sprouts are where they come from: a bud, then a mouth, then a sac. On the third night it hatches.
 Kill them early. Survivors of the night mutate and get bigger. Animals get infected too: orange eyes
@@ -190,9 +231,99 @@ Sump Marsh     foggy, the water soaks you and makes you ill
 The Barrens    hot days, freezing nights, no rain. Cactus is a drink.
 Cinder Woods   ash gets in your lungs outdoors
 Whitefell      freezing. Wear a coat, stay near fire, keep dry.
+Counties made with 3.6 or newer also have The Hollows (green valleys), Reedmere (wetlands, wet feet),
+Amber Wood (autumn forest) and Gallows Moor (open and windy).
 
 CIRNO
 She lives in Whitefell and is not with the monsters. She shows off until you call her a baka, hit
 her or crowd her. Then come the spell cards: Icicle Fall (stand right in front of her), Perfect
 Freeze and Diamond Blizzard. Beat her, or tell her she is the strongest.
+E talks to her or gives her a snack. She asks quizzes: type the answer. Once she likes you, Shift+E asks her to fight on
+your side for a few minutes, as long as you stay in the snow. A lit torch hurts her more and melts her ice.
+When she is losing she adds Frost Columns (keep moving), Sword Freezer (block it) and Great Crusher (get out from under it).
+To hear your own song for her, put it in the sounds folder as cirno.mp3, cirno.m4a or cirno.wav.
+
+TOUHOU MUSIC
+Turn it on in Goofy settings. It plays your own songs (mp3, m4a or wav) from the folder sounds\touhou. The names decide what they do:
+- cirno in the name: her theme. Quiet when she is near, loud in the fight.
+- piano or ending in the name: the music when your game ends. It also turns up very rarely in between.
+- anything else: plays now and then, in the menu and in the game.
+Only you hear them. They are never sent to friends or uploaded.
+
+Cirno is from Touhou Project by ZUN (Team Shanghai Alice). This game is a fan work and not official.
 Turn her off in Goofy settings. In multiplayer the host's setting counts.
+
+ERROR CODES
+When something goes wrong the game or the launcher shows a code. Find it here, or read it out to whoever helps you.
+J is joining, S is saves and hosting, G is the game and graphics, V is your voice, L is the launcher.
+
+J01  That game is on a different version.
+     Everyone needs the same one. Press Update in the launcher.
+J02  That game is full.
+     Eight players is the most. Wait for someone to leave.
+J03  Nobody answered at that address.
+     Check the address, and that the host is in their county.
+J04  The connection to the game was lost.
+     The host may have closed it, or the internet dropped. Join again.
+J05  No game was found under that name.
+     Check the spelling, and that the host is in their county with the name open.
+J06  The host did not answer.
+     Check that they pasted your newest code and are in their county.
+J07  The game could not open a connection.
+     Check that you are online and that your firewall allows Marrow County.
+S01  The game's network port is already in use.
+     Close any other copy of the game, then try again.
+S02  This save is damaged and will not open.
+     The file was not changed. Restore a backup with Saves in the launcher.
+S03  This save is from a newer version of the game.
+     Press Update in the launcher, then open it again.
+S04  The game could not save.
+     The disk may be full or the file is in use. Free some space and keep playing. It tries again every 90 seconds.
+S05  The county could not start.
+     Restart the game. If it keeps happening, pass this code on.
+G01  Your graphics driver is too old or missing.
+     Install the newest driver for your graphics card. The game needs OpenGL 3.0.
+G02  The 3D picture could not start.
+     Restart the PC. If it still fails, update your graphics driver.
+G03  Your graphics driver refused part of the picture.
+     Update your graphics driver.
+G04  The game stopped because of a mistake in it.
+     Start it again. Your last save is safe. crash.txt says what happened.
+G05  The PC ran out of memory.
+     Close other programs, then start the game again.
+G06  Something in the county went wrong, and the game carried on.
+     If things act strangely, leave and load again. server-errors.txt says what happened.
+G07  Part of Windows that the game needs is missing.
+     Press Update in the launcher to repair the game, then restart the PC.
+V01  No microphone was found.
+     Plug one in. Until then, press T to type.
+V02  Windows would not open the microphone.
+     Allow it in Windows Settings, Privacy, Microphone. Until then, press T to type.
+L01  Could not reach the update page.
+     Check your internet connection and try again.
+L02  The update list is damaged.
+     Nothing was changed. Try again in a few minutes.
+L03  A file arrived damaged.
+     Nothing was changed. Try again.
+L04  The game is still open.
+     Close it, then try again.
+L05  A file could not be written.
+     The disk may be full, or another program is using the file. The old version was kept.
+L06  The game would not start.
+     Press Repair or Update. If your antivirus blocked it, allow Marrow County.
+L07  There is no earlier version to go back to.
+     One is kept each time you update.
+L08  That backup is empty.
+     Pick another one.
+L09  The list of old versions could not be read.
+     Check your internet connection and try again.
+L10  Windows would not make the shortcut.
+     Right-click the launcher and choose Send to, Desktop.
+L11  The game needs Wine, which is free.
+     Linux only. The launcher shows the command that installs it.
+L12  This needs curl or wget.
+     Linux only. Install one of them with your package manager.
+L13  The update address is not safe to use.
+     Use one that starts with https.
+L99  Something else went wrong in the launcher.
+     Restart it. If it keeps happening, pass this code on.
