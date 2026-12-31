@@ -1,0 +1,15 @@
+MARROW-VERSIONS 1
+3.5.0|30 Dec|e4c6ca6a356e00d23417ca2568167a18e86f220f|5dc0a8e80dcbe54b58b086c158f5959dd2021fe0a01ca83df2a2163585a7df94|Torches, armor slots, bigger backpacks and mirrors
+3.4.0|30 Dec|2721d6a13b6c22a6da370293390056f2babcd3f7|3b3f1ec4cae811eccbfbcd9b048ad79b2bed8d0e251aee3e18bc5ffe7a068781|Mountains, and clothes that matter
+3.3.0|30 Dec|34d379aaaca3f44c177d4302d2c4030fb15ad4fb|a3decef59bbfefb4de08c580ad8a41bb490b380f73cd747ef20f05f3fd96f150|Learn to play, voice chat and walkie-talkies
+3.2.0|30 Dec|798b515ab2be3516a22ea331fdb6922b4e39774e|690f3c38cb5bfae4586e99d04ee3adf1854fc7a35ac437b0cd7dc2b7cc7d6696|Make your own character
+3.1.2|30 Dec|old/3.1.2|4054d55d81f1b7317fbbe5dd7d885d1ea3870bc97f7fd840f202862485437c80|Fixed floating roof pieces (never released)
+3.1.1|30 Dec|2c6c0c9820bdeb336a12e6f14941361e5b63b496|ac2690e6b6694b0d2584869b6eee0b5cc2a1dc458b35a8d3cc479564d28a705f|Invite friends with a name
+3.1.0|30 Dec|0debfcaffa023d1cb9772833320108026618c8b4|57f8fe478954ef4da491969b4ae68c198a7d5ab0d89090994cb128df96f93562|A bigger map, and playing over the internet
+3.0.3|29 Dec|24e1a0030499b4c6eaedfabb086860fa077fecf8|3003132da8bbc2293feeafbc37ea283f387b48769002dddf3a4ffe888010d579|Desktop shortcut and launcher updates
+3.0.2|29 Dec|dcc4d5ff977dde4aae6ca920d0f7e41c6d08e171|8cc818d69bfc4b77659f32445452744d10ccb0e77cba833651c685aca45be712|Says who made it
+3.0.1|29 Dec|49f588f700679a53344a497998332d591c63f10e|98e1978064e6e40417620085910339e566933eb81288670eede0a3eeee27543d|The first version with online updates
+3.0|29 Dec|old/3.0|8e84777a394c032b228b88b6a791ab8fc595ec8605ad093e12501c4416627986|Hives, the coast, the river and rich streets
+Early 3|29 Dec|old/Early-3|4de25db53180232c08652062f31eb50ec32aef450b167cdcf57dd09fb8ee0b49|The last one before 3.0
+Early 2|29 Dec|old/Early-2|b7551afe03a75d5cc66e8d5c38cc244899c264557c5a4938569450f7d0df7e80|Regions, hills, proper rooms and Cirno
+Early 1|29 Dec|old/Early-1|3c38afaa53116c0d877d364d7e5af60be2386edeeb8810f3bcc1ad5306a5632f|The oldest copy there is
