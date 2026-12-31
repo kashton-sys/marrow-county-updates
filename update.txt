@@ -1,11 +1,111 @@
 MARROW-UPDATE 1
-version=3.5.0
-file=e35f72d290e50f13d68c77f9e65da890d593a177daea4d22b2040eaf4c2f8607|12729|How to play.txt
-file=d7310da3f281973f8eb3bc74ff95fd8d8bcc3c4999fba5eaba88677632659f27|1337856|Marrow County.exe
-file=4a0588191abd36055b43d20b114a032ec087e6a0c0d0e08e133298b4b26efed5|112128|Marrow Launcher.exe
-file=e219693e51dc338233e30c64b3eb45a67b66ec553843c82a1c053051a3d974ff|11045|Patch notes.txt
-file=552f154f722f0e1db8b25e81a3fee0ffa3e9b7a0527c4dc2d79759bd17feacb5|5|version.txt
+version=3.7.0
+file=07fb420d03ecf4b97237154e4714b35d4f0bed45332cee8d9397ba1294f27135|20357|How to play.txt
+file=44f48e59a713ff500e4262caaf77284ec2ce583458de9e2c7bcd7fda1d1b984d|1573888|Marrow County.exe
+file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
+file=d698b8847ad0b4d84d805fc90e1cbef3831ec50bd46ae91ecfed8b37647ca602|16978|Patch notes.txt
+file=c6ca5c049c05d2d1c3bca4546cbbc83c2ab0124ee8c160d1e1b4fe39e3fee3ee|5|version.txt
+file=b1e3b6d523b3d3b0979ac67254448b0cff40bbbfa0da13a71c6cbfa167afc928|2033|versions.txt
 notes:
+VERSION 3.7.0
+
+EVERYONE NEEDS 3.7 TO PLAY TOGETHER. Older versions can't join.
+3.6.0 never came out on its own, so everything listed under it is new to you too.
+The bigger county, new lands, roads and farms only exist in a NEW county. Old saves keep their old map.
+
+PICK YOUR MAP SIZE
+- When you start a new county you choose how big it is: 1000, 2000, 3000, 4000 or 5000 meters from edge to edge.
+- Small maps load much faster, and friends run into each other sooner. Every size has a city, towns, farms, snow and mountains.
+- The size stays with the county, and friends who join get the same map.
+
+MIMICS
+- They act like players now: they carry things, wear bags, crouch when you crouch, use a flashlight, and copy your signs and dances a moment late.
+- They stroll, stop, look around and cut corners. Survivors walk more naturally too.
+- They no longer jump you the second you get close. How long you have depends on the night, being alone, and turning your back.
+- Give them food, bandages or a weapon, ask them to come along, or tell them to stop with a hand sign. It can buy you time.
+- Told to stay, a mimic now really stays. Some used to say yes and walk off.
+- Look someone in the face for a few seconds and you may notice something. Mimics never eat, heal, build, ride or shoot.
+- Once the act is over they sprint, block, shove your guard aside, dodge and beg. One that gets away comes back pretending again.
+- With friends, a mimic may look like a friend who is far away.
+
+CIRNO
+- A new look, much closer to her real one.
+- Talk to her with E, bring her snacks, and answer her quizzes. If she likes you, Shift+E gets her on your team for a while.
+- She freezes frogs, remembers who beat her, and is always cold to stand next to.
+- The fight has three parts and three new spell cards: Frost Columns, Sword Freezer and Great Crusher. Fire hurts her more.
+- She has her own fight music. Want something else? Put a file named cirno.mp3 in the game's sounds folder. Only you will hear it.
+- New Goofy setting: Touhou music. It plays your own songs from the folder sounds\touhou, all over the game. No songs come with the game.
+- Cirno hums her theme quietly when she is near, and it gets loud when you fight her.
+- Cirno is from Touhou Project by ZUN (Team Shanghai Alice). This is a fan work and not official.
+
+YOUR BAG
+- The hotbar has 10 places (keys 1 to 9 and 0), and your bag has 3 rows of 10. A school bag adds 2 rows, a hiking pack 4.
+
+SEASONS
+- Spring, summer, autumn and winter. Each land gets harder in its own way. Dry country is mild or hot by day and freezing at night.
+
+FISHING
+- Fishing rods, makeshift rods, lures, can lures and worms. Click to cast, wait for the float to go under, then click again.
+- Fish traps fill up while you are away, much faster with bait.
+
+FARMS AND HORSES
+- Farms with barns, windmills, farmhouses, cows, sheep, pigs and hens. Milk, wool, eggs and meat.
+- Horses can be tamed with food, saddled, ridden and hitched to a carriage.
+
+MORE TO FIND
+- Most houses now have a dirt or paved road to them. Only the secluded ones don't.
+- Many more small unnamed places out in the wild.
+- Makeshift axes, knives, saddles and fire drills.
+
+ERROR CODES
+- When something goes wrong, the game and launcher show a code like J04. "How to play" lists them all.
+
+FIXED
+- Buildings that touch each other no longer have windows into the neighbor's rooms (new counties).
+- In big counties, lost convoys, road walkers and herds could not find a road near you.
+- In big counties, monsters could miss the light in your own window.
+- Friends could be thrown out at nightfall in a big county, or while a slow PC was still loading it.
+- Hosting a big county loads faster.
+- Prepper houses hold clearly more than normal ones again (new counties).
+VERSION 3.6.0
+
+EVERYONE NEEDS 3.6 TO PLAY TOGETHER. Older versions can't join.
+The bigger county, new houses and new lands only exist in a NEW county. Old saves keep their old map.
+
+A MUCH BIGGER COUNTY
+- New counties are 5 by 5 kilometers, about 27 times as much land. Loading one takes about 11 seconds.
+- Four new lands: The Hollows (valleys), Reedmere (wetlands), Amber Wood (autumn forest) and Gallows Moor.
+- Waterfalls come down from the mountains. Small and medium wooden shacks are hidden up there too.
+- Many more towns and villages, and a few houses with the lights still on.
+- The map zooms with the mouse wheel and moves when you drag it.
+
+HOUSES THAT MAKE SENSE
+- New houses have real floor plans: a hall, living room, kitchen, bedrooms and a bathroom, with doors where you expect them.
+
+THE KEEPERS
+- People in red who worship the flesh plants. They light candles around them and pray. Monsters eat them anyway.
+- They leave you alone if you keep your distance. Stand too close to the plant, or hurt it, and they all come for you.
+- Raw flesh makes them happy, and they pay for it.
+
+LOOT FROM THE DEAD
+- Anyone who dies drops a bag with their weapon, ammunition and what was in their pockets.
+
+FIGHTING
+- Hold right-click to block. Click while blocking to shove. Block at the last moment to stun what hit you.
+- Hold left-click for a heavy swing.
+- With a gun, right-click aims. Q and E lean while you aim or block.
+- Sneak up behind something with a knife to kill it quietly. Slide, and drag or carry a hurt friend.
+- Weapons wear out. A whetstone sharpens blades.
+- New weapons: crossbow, nail gun, chainsaw, flamethrower, leaf blower, electric guitar, giant fish and a rubber chicken.
+- Fit scopes, gun lights and bigger magazines, or saw a shotgun short.
+
+LAUNCHER
+- "Time capsule: old versions" lets you play every old version there is. They are not recommended for normal play.
+- Each old version keeps its own saves, so your real county is safe.
+
+FIXED
+- People walking the roads and guards now stand up straight. They used to look crouched.
+
 VERSION 3.5.0
 
 EVERYONE NEEDS 3.5 TO PLAY TOGETHER. Older versions can't join.
