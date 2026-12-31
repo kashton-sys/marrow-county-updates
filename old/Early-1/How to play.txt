@@ -1,0 +1,25 @@
+﻿MARROW COUNTY
+
+Start "Marrow County.exe". Keep the "sounds" folder next to it.
+
+PLAYING WITH FRIENDS
+1. Everyone needs a copy of this whole folder.
+2. One person picks "Host for friends". If Windows asks, allow it on private networks.
+3. Same house or Wi-Fi: friends pick "Join a friend" and choose the game from the list,
+   or type the address shown in the host's Esc menu.
+4. Over the internet: the host forwards TCP port 27420 on their router and gives out their public
+   address, or everyone uses the same VPN tool.
+
+CONTROLS
+WASD move        Shift run          Ctrl or C crouch    Space jump
+E use            Shift+E latch a door from inside, push furniture, climb out
+Left click hit or use                 X take down (curtains, boards, your builds)
+B build (hammer in hand), wheel to choose, click to place, R to turn
+Tab inventory and crafting            G drop             1-6 hotbar
+F flashlight     R reload           M map               T chat
+V radio (answers when it rings)       N mute or unmute your radio
+Esc menu, settings and field guide    F3 speed           F11 fullscreen
+
+HIDING
+The top right corner says how many openings can be seen through.
+Cover windows with curtains (3 cloth) or rags (2 cloth), or board them up fully.
