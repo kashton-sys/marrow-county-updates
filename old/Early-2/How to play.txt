@@ -1,0 +1,56 @@
+MARROW COUNTY
+
+Start "Marrow County.exe". Keep the "sounds" folder next to it.
+
+NEW IN THIS VERSION
+Regions, hills, proper rooms and Cirno only exist in a NEW county. Older saves still load,
+with their old map.
+
+PLAYING WITH FRIENDS
+1. Everyone needs a copy of this whole folder, the same version for everybody.
+2. One person picks "Host for friends". If Windows asks, allow it on private networks.
+3. Same house or Wi-Fi: friends pick "Join a friend" and choose the game from the list,
+   or type the address shown in the host's Esc menu.
+4. Over the internet: the host forwards TCP port 27420 on their router and gives out their public
+   address, or everyone uses the same VPN tool.
+
+CONTROLS
+WASD move        Shift run          Ctrl or C crouch    Space jump
+E use            Shift+E latch a door from inside, push or pull furniture, climb out
+Left click hit or use                 X take down (curtains, boards, your builds)
+B build (hammer in hand), wheel to choose, click to place, R to turn
+Q block the window or door you look at with furniture from the same room
+H hide in a wardrobe or locker, or under a bed
+Tab inventory and crafting            G drop             1-6 hotbar
+F flashlight     R reload           M map               J journal
+T type to people nearby               Y hold to speak to them
+V radio (answers when it rings)       N mute or unmute your radio
+Esc menu, settings and field guide    F3 speed           F11 fullscreen
+
+BARRICADES (windows and doors)
+Wood      boards from planks and nails. Cheap.
+Metal     sheets from 2 plates and 4 nails. Tougher than wood. Two sheets cover the whole opening.
+Cabinet   stand near one and press Q, or build a tall cabinet with the hammer. Push it with Shift+E,
+          push again to pull it loose. A door with furniture against it will not open.
+The top right corner says how many openings can be seen through. Curtains (3 cloth) and rags
+(2 cloth) hide you too.
+
+REGIONS, EASIEST FIRST
+Larkfield      mild, berries
+Marrow Woods   pines, quiet
+Sump Marsh     foggy, the water soaks you and makes you ill
+The Barrens    hot days, freezing nights, no rain. Cactus is a drink.
+Cinder Woods   ash gets in your lungs outdoors
+Whitefell      freezing. Wear a coat, stay near fire, keep dry.
+
+TALKING TO PEOPLE
+Real survivors ask who you are. Answer with T, or hold Y and speak. You can ask their name, for
+food, for directions, about the monsters, or to trade. Be decent and they help. Be rude and they
+stop talking. Neighbors only copy you or call you closer.
+Speech is understood on your own PC by Windows, in English. Nothing is sent anywhere.
+
+CIRNO
+She lives in Whitefell and is not with the monsters. She shows off until you call her a baka, hit
+her or crowd her. Then come the spell cards: Icicle Fall (stand right in front of her), Perfect
+Freeze and Diamond Blizzard. Beat her, or tell her she is the strongest.
+Turn her off in Goofy settings. In multiplayer the host's setting counts.
