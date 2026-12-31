@@ -1,0 +1,7 @@
+MARROW-UPDATE 1
+version=3.0
+file=3ebe01d77c9552151e14e1efa51ece580adc5d262600033eb73b0602a280d07f|4823|How to play.txt
+file=27957cae51f87cdb0f91f98e5f830eb1a4e0fb903b688aac516612f805416ddb|704512|Marrow County.exe
+file=a416ea84421fa7e1351582da48235bac88380a337ec5cb5a9239dc7d57908b4b|3|version.txt
+notes:
+Hives, the coast, the river and rich streets
