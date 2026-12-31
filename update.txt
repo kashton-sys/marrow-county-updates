@@ -1,12 +1,52 @@
 MARROW-UPDATE 1
-version=3.8.0
-file=b270e07fd97dac17f6bdd9245ed1bf795d7b6ba654c1de96b6019da5f54076c7|21012|How to play.txt
-file=1304b9b8e35467ec451a7dea0a661b94e6efcfddcac281bcd475641b6322a52b|1725952|Marrow County.exe
+version=3.9.0
+file=f7473cd4acb19e53ad9e5423c30a281784368ac44287ea58506befefb07aef78|21730|How to play.txt
+file=7275eb685a055ff77ffb07db8936da1ec1c288ea31f73d3ca05d351a4f487247|1778176|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=892240c994e25a72ce8dea3f447c2c46c4884aa332363d412cc35961a239cb8d|19091|Patch notes.txt
-file=da2b77adbd557e6ddeb4d4e49019eb8b75567c055d0a03cd01af5b94f7ee837d|5|version.txt
-file=84d09ee544c091058e0ef1e13f7543bb82939e8251f0265d94dc4b0e4902c5f9|2214|versions.txt
+file=d7a1d34ee5009d172fb1884caeaa11d58ec7cbbe4082a243cdf395e59ea73401|21481|Patch notes.txt
+file=07332f6810639c13c53ccc9bbe9b3093d73d997994e8146e8f05a04ab39cd0d7|5|version.txt
+file=54c7c5e9467163a684feeb51f351d31e0bdca7dd12213d98e5203ac32d01c969|2392|versions.txt
 notes:
+VERSION 3.9.0
+
+EVERYONE NEEDS 3.9 TO PLAY TOGETHER. Older versions can't join.
+Basements, the new house layouts, light switches, candles and torches that are already in houses only exist in a NEW county.
+Everything else works in the counties you already have.
+
+BASEMENTS AND CELLARS (new counties)
+- Many houses have a basement. Walk down the stairs and find laundry, a workbench, food shelves, a second living room or just boxes.
+- Others have a cellar with a door in the ground outside, against the wall. Press E to climb down. Some houses have both.
+- It is dark down there, even at noon. Bring a light, or find the switch.
+- Monsters can follow you down the stairs. A few cellars already have something growing in them.
+
+HOUSES LIKE REAL HOUSES (new counties)
+- New floor plans: you come in through a hall or the living room, the kitchen is next to it, bedrooms and the bathroom are off to the side or upstairs.
+- More windows, on every side and on both floors.
+
+LIGHT AND POWER
+- Light switches on the walls, with a lamp in the middle of the room. Press E. Lit windows can be seen from outside at night.
+- When the county's power dies, the switches stop working. A fuse box wired to your own power brings the whole building back.
+- New to build: light switch, fuse box, large battery (as much as six battery banks) and a water wheel (power day and night, has to stand in water).
+- Every light that is on uses power, so a battery runs down faster with the whole house lit.
+- Candles in homes and churches, torches and fire barrels outside sheds, cabins and barns.
+
+MONSTERS
+- They have a real cone of vision now. They see far ahead, a little to the sides and nothing behind them. Sneak up from the back. They still hear you.
+- Fixed: a monster hurt on a roof could run off the edge through the air and vanish. Now it falls.
+- You can crawl through the holes they break in walls. Press Space at the hole.
+
+WINDOWS
+- Taking a pane out quietly takes longer than smashing it now. Walk away and the pane stays in.
+
+THE WORLD
+- Much more clutter, inside and outside.
+- Fixed: some furniture could be seen through from behind or below.
+- Fixed: the edges of some roofs in the crowded parts of town were drawn wrong.
+
+MENUS
+- Fixed: the name you typed for a new county went back to your last one after the Sandbox page.
+- Fixed a few smaller menu bugs.
+
 VERSION 3.8.0
 
 EVERYONE NEEDS 3.8 TO PLAY TOGETHER. Older versions can't join.
