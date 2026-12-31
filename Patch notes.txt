@@ -1,3 +1,43 @@
+VERSION 3.9.0
+
+EVERYONE NEEDS 3.9 TO PLAY TOGETHER. Older versions can't join.
+Basements, the new house layouts, light switches, candles and torches that are already in houses only exist in a NEW county.
+Everything else works in the counties you already have.
+
+BASEMENTS AND CELLARS (new counties)
+- Many houses have a basement. Walk down the stairs and find laundry, a workbench, food shelves, a second living room or just boxes.
+- Others have a cellar with a door in the ground outside, against the wall. Press E to climb down. Some houses have both.
+- It is dark down there, even at noon. Bring a light, or find the switch.
+- Monsters can follow you down the stairs. A few cellars already have something growing in them.
+
+HOUSES LIKE REAL HOUSES (new counties)
+- New floor plans: you come in through a hall or the living room, the kitchen is next to it, bedrooms and the bathroom are off to the side or upstairs.
+- More windows, on every side and on both floors.
+
+LIGHT AND POWER
+- Light switches on the walls, with a lamp in the middle of the room. Press E. Lit windows can be seen from outside at night.
+- When the county's power dies, the switches stop working. A fuse box wired to your own power brings the whole building back.
+- New to build: light switch, fuse box, large battery (as much as six battery banks) and a water wheel (power day and night, has to stand in water).
+- Every light that is on uses power, so a battery runs down faster with the whole house lit.
+- Candles in homes and churches, torches and fire barrels outside sheds, cabins and barns.
+
+MONSTERS
+- They have a real cone of vision now. They see far ahead, a little to the sides and nothing behind them. Sneak up from the back. They still hear you.
+- Fixed: a monster hurt on a roof could run off the edge through the air and vanish. Now it falls.
+- You can crawl through the holes they break in walls. Press Space at the hole.
+
+WINDOWS
+- Taking a pane out quietly takes longer than smashing it now. Walk away and the pane stays in.
+
+THE WORLD
+- Much more clutter, inside and outside.
+- Fixed: some furniture could be seen through from behind or below.
+- Fixed: the edges of some roofs in the crowded parts of town were drawn wrong.
+
+MENUS
+- Fixed: the name you typed for a new county went back to your last one after the Sandbox page.
+- Fixed a few smaller menu bugs.
+
 VERSION 3.8.0
 
 EVERYONE NEEDS 3.8 TO PLAY TOGETHER. Older versions can't join.
