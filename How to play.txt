@@ -112,12 +112,18 @@ Broken windows still have glass in them. E clears it (quieter crouched). Space c
 you may get cut. You can jump out of a window at any height. Your legs will pay for it.
 E climbs a ladder. Shift+E pulls an attic ladder up behind you, and nothing can follow.
 Some buildings have a ladder up to the roof.
+To take a whole pane out quietly, look at the window with a knife or crowbar and press Shift+E. It is slow, and
+smashing it is quicker but loud.
+
+BASEMENTS AND CELLARS (new counties)
+Many houses have stairs down to a basement. Others have a wooden door in the ground outside: E climbs down
+and up again. It is dark below. Look for the light switch near the way in, or bring a light.
 
 BARRICADES (windows, doors and holes)
 Wood      boards from planks and nails. Cheap.
 Metal     sheets from 2 plates and 4 nails. Tougher. Two sheets cover the whole opening.
 Cabinet   stand near one and press Q, or build a tall cabinet. Push it with Shift+E.
-Holes     monsters can break through walls. Small ones fit through the hole. Press E to patch it.
+Holes     monsters can break through walls. Small ones fit through the hole. Shift+E patches it, Space crawls through.
 The top right corner says how many openings can be seen through. Curtains (3 cloth) and rags
 (2 cloth) hide you. Something climbing in pushes them open or tears them down.
 
@@ -196,7 +202,7 @@ Gas pumps  fill a car, a balloon or a fuel can until they run dry for good. Afte
            crops, berries or rotten food, then 2 planks to heat it.
 
 POWER, WATER AND BROADCASTS
-City power lasts about a week, then it is gone. Lights, TVs and stoves go with it. The taps run
+City power lasts about a week, then it is gone. Light switches, TVs and stoves go with it. The taps run
 brown for a day or two on what is left in the water towers, then stop.
 Radios that are on, car radios and powered TVs carry emergency broadcasts: a helicopter that drags
 every monster along its path, herds, storms, red nights, airstrikes, lost convoys.
@@ -206,6 +212,9 @@ Plant seeds in planter boxes and water them. Deer, rabbits and boar eat crops, s
 Rain catchers, tanks and pumps hold water. Join them with garden hose: hold it, click one, click the other.
 Generators, solar panels and turbines make power. Join things with cable the same way.
 A sprinkler with water and power looks after the crops by itself.
+Water wheels make power day and night. They have to stand in water, and ice slows them.
+Large batteries store the most. To light a whole house again after the county's power is gone: hang a fuse box
+on a wall inside, wire it to your power, and use the switches. Every light that is on uses power.
 Lit windows can be seen from outside. So can your flashlight. Close the curtains.
 
 FARM ANIMALS AND HORSES (new counties)
