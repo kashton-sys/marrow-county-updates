@@ -1,4 +1,5 @@
 MARROW-VERSIONS 1
+3.9.0|31 Dec|2ae6a5bd94da87d34ad5b6d723d0f1d18ebf2232|88e07e46e73ed8845dace1d306f781e23a9290e7c45a2667b596aa7e3fe9ef32|Basements, light switches, and houses like real homes
 3.8.0|31 Dec|68a14109ea3fa8c81026a2e97c9a0ca3bdd8d1c4|896583aa6610c523c4efa2f0592c278da6d049d6d4af5f3190bad34c5d2fd4a9|Volume sliders, the knock, the Collector and better models
 3.7.0|30 Dec|176c3a590e7ae00e4279347d37397909d48a8f24|067fac950258dc588a89255cec0053165bbddacb80274ece7ce528cf89b0de2e|Pick your map size, seasons, and mimics that act like players
 3.5.0|30 Dec|e4c6ca6a356e00d23417ca2568167a18e86f220f|5dc0a8e80dcbe54b58b086c158f5959dd2021fe0a01ca83df2a2163585a7df94|Torches, armor slots, bigger backpacks and mirrors
