@@ -1,3 +1,17 @@
+VERSION 3.13.0
+
+EVERYONE NEEDS 3.13 TO PLAY TOGETHER. Older versions can't join.
+Everything here works in the counties you already have.
+
+- The goose. It lives by water. It is not a monster. It is worse. Hit it to get your things back, or feed it and it will look out for you for five minutes.
+- Footprints that stop in the middle of a field. Don't turn your back on them.
+- Some nights the street lamps go out one after another, starting far away.
+- Lights no longer flicker, and lamps fade in and out instead of popping.
+- Cirno, Daiyousei and the fake Cirno are much rarer. If you meet her she stays away for days, and if you beat her she stays away even longer. Loading the county no longer brings her back early.
+- A TV keeps its own shape when you turn it on.
+- No more shop shelves crowding the stairs in houses and offices. The Collector keeps your things on bookshelves now. Old counties are tidied too.
+- If the Keepers mark you, whatever they already sent after you leaves you alone too.
+
 VERSION 3.12.0
 
 EVERYONE NEEDS 3.12 TO PLAY TOGETHER. Older versions can't join.
