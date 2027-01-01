@@ -1,12 +1,107 @@
 MARROW-UPDATE 1
-version=3.10.0
-file=3f44b798605091b40e397b74f2955039a73020d3eb1edd2458707e52116e9d4a|23212|How to play.txt
-file=0422cdef4ffaae10b66ed7b92fcf810607ad81ffc543ec9e9998a506bbe9b4b4|2925568|Marrow County.exe
+version=3.12.0
+file=d5e3949e10427e69fe9ec51657e3ffdde6fd9bd52ab23da73fb0c7d33fbeda14|26499|How to play.txt
+file=17640f636de8c0f6af01179c25e33085b4d88834d5144c73dd35a4fe04a2bef4|3130368|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=66249ed935397b7eb0a834600fdf6fad2df6ccc499271b02a946f1cfd7253408|24858|Patch notes.txt
-file=9998bdb5d4bbf4aaee04bd2190661b4069656b8cd5ed8d99a23ff7d457860fa1|6|version.txt
-file=d72a902e75f9b2ddaac81c67d66fd230f9008cc65332e2ba43d075e1425accb0|2565|versions.txt
+file=8d6e23033c2d97fd9ba64666f267940c08ed43b64772c28293e847696a24d88f|30367|Patch notes.txt
+file=53e8e9feb4414e2f48c0106668036211e8edc8f3fa6b39495d9801749ed74b52|6|version.txt
+file=3b917719fe14f4acd5f852e24c2d6103926ae9e6edef58e7c726f00bc576f1c6|2739|versions.txt
 notes:
+VERSION 3.12.0
+
+EVERYONE NEEDS 3.12 TO PLAY TOGETHER. Older versions can't join.
+Town shapes, better rooms, the new cellars and the igloo need a NEW county. Everything else works in the ones you have.
+
+BUILDING
+- Press B with a hammer for the new build menu: everything in nine groups, with what it costs.
+- Furniture goes exactly where you look, not on a grid. R turns it a little at a time. You can pick furniture up and move it.
+- You can build ladders.
+- Wood floors can be broken. Metal takes much longer. Concrete never breaks.
+- Doors hold monsters off for a while. A locked one holds far longer. Some monsters work out the handle.
+- Creative mode in the sandbox: build for free, for exploring and making things.
+
+MONSTERS
+- Fog hides you as well as it hides them. Blind monsters don't care about lights.
+- They find their way around better, and they keep living their lives when nobody is near.
+- Regional kinds: frozen, swamp, burnt, withered and pale ones, each with its own shape and its own trick.
+- The Climber, high up in the snow. Don't let it hold your eyes. (Based on SCP-1529, see the guide.)
+- The Wader, Hanger, Shepherd, Choir and Lampmoth have new tricks.
+- Somebody who is almost Cirno. Very rare.
+- The Keepers come in bigger groups with Callers, Menders and Hollow ones. They sing in rings at night, and what they call doesn't hurt them.
+
+PEOPLE
+- Survivors run, hide or fight back when something comes for them.
+- Voices on the radio answer you now, the false ones too.
+
+WEATHER AND NATURE
+- Storms move. They drift off, fall apart, or get worse.
+- Many things clear the weep now: blades, tools, fire, cars, hogs, floods and blizzards, and your hands if you must.
+- Butterflies, dragonflies, bees, beetles, moths, flies and more.
+- Horses jump over low things at a gallop.
+
+NEW COUNTIES
+- Cities, towns and villages have ragged shapes: round, bent, long, crossed.
+- Rooms have what they are for, and bedrooms and bathrooms have one door.
+- More basements, more cellar doors, with steps down.
+- Somewhere in the snow there may be an igloo.
+
+PICTURE AND SOUND
+- New picture settings for strong computers: High and Ultra.
+- It is quieter inside buildings.
+- Cirno's song plays while she flies about and fights, if you have added one.
+
+FIXED
+- Joining a friend could close the game with error G04.
+- The weep sank into bumpy ground, monsters were stretched on mountains, one attic wall was see-through, and ladders had a black gap.
+- You could use things and talk to people through doors.
+- A friend lying in a river can be helped up from the bank.
+- Furniture in front of a window stops you only if it is really in the way.
+
+VERSION 3.11.0
+
+EVERYONE NEEDS 3.11 TO PLAY TOGETHER. Older versions can't join.
+Everything here works in the counties you already have.
+
+FIXED
+- Joining a friend could close the game with error G04.
+
+HORSES
+- Six breeds: mustang, quarter horse (the fastest), Arabian (runs the longest), Clydesdale (big, tough and slow), pony (small and easy to tame) and Appaloosa. Your old horses stay as they are.
+- Two fed horses that live together can have a foal. It takes after its parents, it is yours, and it has a name.
+- To change a name, stand next to your horse and say "name" and the new name in chat.
+- New: the horse brush. Brush your horse once a day and it learns your whistle. Hold Z, scroll and pick Whistle, and it comes to you.
+
+SHOPPING CART JOUSTING
+- There are shopping carts outside the shops. Climb in and push. They go faster downhill.
+- Make a jousting lance, hold it while you ride a cart, a bike or a horse, and look at whoever you want to hit. The better aim stays on. It only hurts if your county lets friends hurt each other. Monsters can be lanced too.
+- Practise on the jousting dummy you can build.
+
+AT NIGHT, AND NOT ONLY AT NIGHT
+- Sometimes a phone rings in a house where nobody lives. You can answer it.
+- If you walk alone in the dark, listen to your footsteps.
+THE HOUSE YOU LEFT
+- Stay in a house for a while, go out, and it is not quite the same when you come back. First a chair has moved. Then a door is open. Later it is something worse.
+- It never touches what you stored, and it never opens a locked or boarded door.
+
+THE MAIL CARRIER
+- Walks the same round of houses in the morning and leaves something at your door. Never open the door while it stands there.
+- New: the mailbox. Build it outside near your door and you get better mail.
+
+OLD CAMCORDERS
+- Find one in a desk or a wardrobe, or make one at a workbench. Hold the right mouse button to look through it. It sees in the dark and uses your flashlight battery.
+- It shows you things your eyes don't. It also doesn't show you everything your eyes do.
+
+DAIYOUSEI
+- Cirno's shy friend lives in the snow country too. Stand still and she comes over, says sorry for Cirno, patches you up and tells you where Cirno is hiding. Turn Cirno off and she stays away too.
+
+THE DRIVE-IN
+- There is an old drive-in cinema somewhere in the county. At midnight it turns itself on. Watch the whole film, about a minute, and something changes.
+
+YOUR WORLDS
+- Copy a world: pick it under "Play alone" or "Host for friends", then press "Copy this world". The copy is a world of its own.
+- Delete a world: "Delete this world". It asks first.
+- Deleted by mistake? The last 12 are kept in "backups\deleted worlds" in the game folder. Move the file back to "saves" and take the date off its name.
+
 VERSION 3.10.0
 
 EVERYONE NEEDS 3.10 TO PLAY TOGETHER. Older versions can't join.
