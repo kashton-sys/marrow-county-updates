@@ -1,3 +1,15 @@
+VERSION 3.14.0
+
+EVERYONE NEEDS 3.14 TO PLAY TOGETHER. Older versions can't join.
+Your counties still work. Clear doorways, tidy trees and better pools need a NEW county.
+
+- New hands, with real fingers and a thumb that wraps around what you hold.
+- Waterfalls pour over the real cliff edge now instead of hanging in the air.
+- The game uses less memory, most of all on big maps. It looks the same.
+- No more daylight leaking in around the floor of the attic.
+- No more boulders in the living room.
+- New counties: nothing blocks the front door, no trees growing into walls or out of sheer cliffs, far fewer stray puddles, and waterfalls land in proper pools.
+
 VERSION 3.13.0
 
 EVERYONE NEEDS 3.13 TO PLAY TOGETHER. Older versions can't join.
