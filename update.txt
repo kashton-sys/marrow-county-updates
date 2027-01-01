@@ -1,12 +1,26 @@
 MARROW-UPDATE 1
-version=3.12.0
-file=d5e3949e10427e69fe9ec51657e3ffdde6fd9bd52ab23da73fb0c7d33fbeda14|26499|How to play.txt
-file=17640f636de8c0f6af01179c25e33085b4d88834d5144c73dd35a4fe04a2bef4|3130368|Marrow County.exe
+version=3.13.0
+file=c7db3c407dbc57a7b81cade18f78deda6f99562f2dfdedc232ae3a089c5b0d05|26690|How to play.txt
+file=ac0b4b2560ff60112e8bc8233935ad6861ce398ff4fcad21366a453fea698db9|3154432|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=8d6e23033c2d97fd9ba64666f267940c08ed43b64772c28293e847696a24d88f|30367|Patch notes.txt
-file=53e8e9feb4414e2f48c0106668036211e8edc8f3fa6b39495d9801749ed74b52|6|version.txt
-file=3b917719fe14f4acd5f852e24c2d6103926ae9e6edef58e7c726f00bc576f1c6|2739|versions.txt
+file=185db9ca978b22011ba3919e88f2e2b6c2d16e4151fef1ae399a57fca572869d|31381|Patch notes.txt
+file=4307e1a78f558b9576e1a48f0d792f54e3df66c8530e44bfab361d98f39ef6f9|6|version.txt
+file=88df3a1f9aadba95dfbb3753d7f1bda2f60225819e31859748165c643d9d7ff8|2932|versions.txt
 notes:
+VERSION 3.13.0
+
+EVERYONE NEEDS 3.13 TO PLAY TOGETHER. Older versions can't join.
+Everything here works in the counties you already have.
+
+- The goose. It lives by water. It is not a monster. It is worse. Hit it to get your things back, or feed it and it will look out for you for five minutes.
+- Footprints that stop in the middle of a field. Don't turn your back on them.
+- Some nights the street lamps go out one after another, starting far away.
+- Lights no longer flicker, and lamps fade in and out instead of popping.
+- Cirno, Daiyousei and the fake Cirno are much rarer. If you meet her she stays away for days, and if you beat her she stays away even longer. Loading the county no longer brings her back early.
+- A TV keeps its own shape when you turn it on.
+- No more shop shelves crowding the stairs in houses and offices. The Collector keeps your things on bookshelves now. Old counties are tidied too.
+- If the Keepers mark you, whatever they already sent after you leaves you alone too.
+
 VERSION 3.12.0
 
 EVERYONE NEEDS 3.12 TO PLAY TOGETHER. Older versions can't join.
