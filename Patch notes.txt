@@ -1,3 +1,13 @@
+VERSION 3.15.0
+
+You can still play with friends who are on 3.14. All your counties still work.
+
+- The whole game has been rebuilt in a new programming language, Rust. It should look and play the same, and it uses less memory.
+- This is brand new, so it may still have bugs or crash. If it gives you trouble, you can go back to 3.14.0 from the versions list in the launcher.
+- New setting: uncapped fps. Turn it on to see how fast your PC can run the game. It shows the counter and makes the PC work harder.
+- Mirrors no longer reflect, because that made the game lag. A mimic can't be caught in a mirror any more: watch whether it eats.
+- The lesson about boarding up windows now says how to do it with the build menu.
+
 VERSION 3.14.0
 
 EVERYONE NEEDS 3.14 TO PLAY TOGETHER. Older versions can't join.
