@@ -7,6 +7,11 @@ New places only exist in a NEW county. Older saves still open, with their old ma
 OLD VERSIONS
 "Time capsule" in the launcher plays any old version, with its own saves. Just for fun, not for normal play.
 
+YOUR WORLDS
+Pick a saved world under "Play alone" or "Host for friends". You can continue it, copy it or delete it there.
+A deleted world is kept for a while in "backups\deleted worlds". To get it back, move the file to "saves"
+and take the date off its name.
+
 PLAYING WITH FRIENDS
 1. Everyone needs the same version. The launcher's "Make a copy for a friend" makes a zip to send.
 2. One person picks "Host for friends". If Windows asks, allow it on private networks.
@@ -30,7 +35,7 @@ Hold U       talk with your own microphone. Quieter with distance, muffled throu
 Hold O       walkie-talkie, for friends who are far away. Everyone has one, no batteries. Storms make it crackle.
              If your radio is unmuted (N), monsters near you hear it too. Not every voice on it is a friend.
 Tap Z        point at something. Friends see a marker.
-Hold Z       hand signs: hi, stop, be quiet, run, help. Silent. Scroll for ten emotes and dances. Some are loud.
+Hold Z       hand signs: hi, stop, be quiet, run, help. Silent. Scroll for emotes, dances and a whistle. Some are loud.
              Moving, clicking or jumping ends one.
 Your voice goes from your PC to the host and on to your friends, nowhere else, and is never saved to a file. The host's
 game keeps the last few seconds of walkie-talkie talk while it runs. Settings, "Keys, controller, voice"
@@ -64,7 +69,7 @@ E use            Shift+E latch a door from inside, push or pull furniture, climb
 Left click hit or use (hold for a heavy swing)
 Right click aim a gun, or block with anything else. Click while blocking to shove. Q and E lean.
                                       X take down (curtains, boards, your builds)
-B build (hammer in hand), wheel to choose, click to place, R to turn
+B build menu (hammer in hand), wheel to choose, click to place, R to turn
 Q block the window or door you look at with furniture from the same room
 H hide in a wardrobe or locker, or under a bed
 Tab inventory and crafting            G drop             1-9 and 0 hotbar
@@ -132,6 +137,17 @@ BASEMENTS AND CELLARS (new counties)
 Many houses have stairs down to a basement. Others have a wooden door in the ground outside: E climbs down
 and up again. It is dark below. Look for the light switch near the way in, or bring a light.
 
+BUILDING
+Hold a hammer and press B. Pick something, look where it should go and click. Furniture goes exactly where you look.
+"Move furniture" in the same menu picks a thing up and puts it down somewhere else.
+Floors    wood breaks, metal takes far longer, concrete never breaks.
+Doors     a shut door holds monsters for a while, a locked one much longer.
+Creative  a switch on the Sandbox screen. Everything is free and nothing wants you dead.
+
+THE WEEP
+Blades cut it in one go. Tools scrape it off. Your hands work too, but they can make you ill. Light it with a torch
+or a lighter and it burns along. Cars, hogs, floods and blizzards kill it as well.
+
 BARRICADES (windows, doors and holes)
 Wood      boards from planks and nails. Cheap.
 Metal     sheets from 2 plates and 4 nails. Tougher. Two sheets cover the whole opening.
@@ -152,6 +168,8 @@ a gun or fire. Hitting it wakes the whole house.
 THE KEEPERS
 People in red who worship the hives. Monsters attack them too. Keep some distance from the heart and they stay
 calm. Stand next to it too long, or hurt it, and they attack. Give them raw flesh with E and they pay you.
+Callers bring monsters that leave the Keepers alone: stop the Caller first. Menders heal, Hollow ones hit hard.
+At night they sing in rings. Three gifts of flesh, and what they called leaves you alone too for a while.
 
 PEOPLE
 Real survivors ask who you are. Press T to type your answer. Be decent. To win someone over,
@@ -188,6 +206,19 @@ Keys jingling behind you? Turn around. It takes one thing and runs, but it never
 Look at it and it leaves. Hit it and it drops what it took. Locked doors keep it out.
 Everything it takes is on shelves in one house. You are told which way when it robs you.
 
+THE MAIL CARRIER
+In the morning it walks from house to house, always the same way. When it stands at your door, do not open it. Wait until it is gone, then look on the step.
+Build a mailbox outside, near the door, and it puts better things in there.
+Opened the door anyway? Run, or hide. It gives up after a while.
+
+THE HOUSE YOU LEFT
+A house you have lived in changes a little while you are away. Look around when you come home.
+
+OLD CAMCORDER
+Hold the right mouse button to look through it. It sees in the dark and uses the flashlight battery. If somebody is there without it but not on the tape, get away from them.
+
+THE DRIVE-IN
+A big screen somewhere in the county turns itself on at midnight, and you are told which way it is. Stand or sit in front of it and watch until the end.
 FIGHTING
 Block at the last moment to stun what hits you. A knife from behind, crouched, kills quietly.
 Weapons wear out: hold a whetstone and click to sharpen, and hold a scope, gun light or bigger magazine and click to fit it.
@@ -205,10 +236,12 @@ You can climb them. Uphill is slower, the top is cold, and each peak has a small
 
 WILD WEATHER
 Floods, tornadoes, thick fog, dry lightning, ash storms and blizzards. Each land has its own. The radio warns you.
-Get under a roof. A gas mask keeps ash out. The Sandbox screen sets how often they come.
+Storms move: walk out of one, or wait. They can also get worse. Get under a roof. A gas mask keeps ash out. The Sandbox screen sets how often they come.
 
 BIKES, CARS AND BALLOONS (new counties have them parked around)
 Bike       quiet and free. E gets on and off.
+Cart       a shopping cart from outside a shop. Slow on grass, fast downhill.
+Jousting   hold a lance on a cart, bike or horse and look at your rival as you pass. Practise on a dummy.
 Car        most need a battery, engine parts, tires or fuel. A few run fine. Loud. F is the lights.
 Balloon    hold Space to burn gas and climb. Let go to sink. You go where the wind goes.
 Gas pumps  fill a car, a balloon or a fuel can until they run dry for good. After that, build a still: mash of
@@ -236,6 +269,10 @@ Hen       fed hens lay eggs in a hen house nearby.       Pig    meat.
 Trough    fill it with hay. In winter, snow covers the grass and animals starve without it.
 Horse     hold hay, corn, carrots or berries and press E until it trusts you. Then E rides it.
           Shift+E puts a saddle on, or tells it to stay or follow.
+Breeds    mustang, quarter horse (fastest), Arabian (runs longest), Clydesdale (tough, slow), pony (easy to tame), Appaloosa.
+Name      stand next to it and say "name" and the new name in chat.
+Whistle   brush it once a day (horse brush). After two days it comes when you whistle: hold Z, scroll, Whistle.
+Foals     two fed horses living together can have one. Yours have a name from the start.
 Carriage  stand by one with a tame horse close by and press E.
 
 FISHING
@@ -255,6 +292,10 @@ Hanger     in trees. Listen for creaking, look up, walk around.
 Shepherd   follows you. Never run while it is near. Walk at it and it backs off.
 Choir      three singers in a ring. Harmless, but their scream calls others. Go around, quietly.
 Lampmoth   drinks your flashlight. Switch it off or swat it.
+Climber    a white figure high in the snow. It holds your eyes and you freeze. Look away, or let a friend pull you out.
+           Based on "SCP-1529" by Smapti, SCP Wiki, scp-wiki.wikidot.com/scp-1529, CC BY-SA 3.0. The Climber is
+           shared under the same license.
+Cold, swamp, burnt, dry and moor lands have their own kinds of the old monsters. Fog hides you from all that see.
 
 RIVERS AND LAKES
 The middle is deep. Swimming is slow, tires you and soaks you, and you cannot run or crouch in it.
@@ -280,8 +321,12 @@ her or crowd her. Then come the spell cards: Icicle Fall (stand right in front o
 Freeze and Diamond Blizzard. Beat her, or tell her she is the strongest.
 E talks to her or gives her a snack. She asks quizzes: type the answer. Once she likes you, Shift+E asks her to fight on
 your side for a few minutes, as long as you stay in the snow. A lit torch hurts her more and melts her ice.
+She has an igloo somewhere in the snow (new counties). It is hard to find. Something else has learned to look like her.
 When she is losing she adds Frost Columns (keep moving), Sword Freezer (block it) and Great Crusher (get out from under it).
 To hear your own song for her, put it in the sounds folder as cirno.mp3, cirno.m4a or cirno.wav.
+
+DAIYOUSEI
+Cirno's shy friend, also in the snow country. Stand still and she comes to you, heals you a little and tells you where Cirno is. Do not run at her.
 
 TOUHOU MUSIC
 Turn it on in Goofy settings. It plays your own songs (mp3, m4a or wav) from the folder sounds\touhou. The names decide what they do:
