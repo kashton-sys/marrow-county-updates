@@ -114,9 +114,6 @@ Click a worn piece to take it off. Right-click it to mend it with tape or scrap.
 BAGS, BELTS AND HOLSTERS
 Put on a school bag (20 more places), hiking pack (40 more), tool belt or pistol holster. Everyone can see them on you.
 
-MIRRORS
-Mirrors over washbasins and on some dressers show you, your clothes and your wounds. They show a mimic's real face.
-
 YOUR BODY
 Press L. Every part of you can be bruised, cut, burned or broken. Bandage bleeding, disinfect, stitch deep
 wounds, splint broken bones. Change dirty bandages. Bad legs slow you, bad arms ruin your swing.
@@ -192,7 +189,7 @@ Your microphone is never used to understand words here. Type to them with T.
 MIMICS
 They pretend to be people. They carry things, crouch when you crouch, and copy your signs and dances a moment late.
 Ask questions: their story does not add up. Look one in the face for a few seconds and you may notice something wrong.
-A mimic takes food but never eats it, and never heals, builds, rides or shoots. A mirror shows its real face.
+A mimic takes food but never eats it, and never heals, builds, rides or shoots.
 It can only stand being close to you for so long. Food, a gift, or the stop sign (hold Z) buys time. Night, being
 alone and turning your back make it worse. Once it drops the act it sprints, blocks, dodges and begs.
 With friends, one may look like a friend who is far away.
