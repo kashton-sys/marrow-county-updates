@@ -1,12 +1,24 @@
 MARROW-UPDATE 1
-version=3.13.0
+version=3.14.0
 file=c7db3c407dbc57a7b81cade18f78deda6f99562f2dfdedc232ae3a089c5b0d05|26690|How to play.txt
-file=ac0b4b2560ff60112e8bc8233935ad6861ce398ff4fcad21366a453fea698db9|3154432|Marrow County.exe
+file=bc2401fe7fd9c7360db68325321fd9d845e325e48605978288e4a5d7c9102b7a|3169792|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=185db9ca978b22011ba3919e88f2e2b6c2d16e4151fef1ae399a57fca572869d|31381|Patch notes.txt
-file=4307e1a78f558b9576e1a48f0d792f54e3df66c8530e44bfab361d98f39ef6f9|6|version.txt
-file=88df3a1f9aadba95dfbb3753d7f1bda2f60225819e31859748165c643d9d7ff8|2932|versions.txt
+file=fc1622563e093a22a8080da24a36af50a143d35b3a1c4befd3c89eb0944db239|32053|Patch notes.txt
+file=456202baf8dc591c9709af663425c3d5a6607453acc29ac1324333c7a494a705|6|version.txt
+file=78a6dca27f87cd905bcc23cc230b94e02c5c696a4422e9d8cd3e2f8a3491764d|3100|versions.txt
 notes:
+VERSION 3.14.0
+
+EVERYONE NEEDS 3.14 TO PLAY TOGETHER. Older versions can't join.
+Your counties still work. Clear doorways, tidy trees and better pools need a NEW county.
+
+- New hands, with real fingers and a thumb that wraps around what you hold.
+- Waterfalls pour over the real cliff edge now instead of hanging in the air.
+- The game uses less memory, most of all on big maps. It looks the same.
+- No more daylight leaking in around the floor of the attic.
+- No more boulders in the living room.
+- New counties: nothing blocks the front door, no trees growing into walls or out of sheer cliffs, far fewer stray puddles, and waterfalls land in proper pools.
+
 VERSION 3.13.0
 
 EVERYONE NEEDS 3.13 TO PLAY TOGETHER. Older versions can't join.
