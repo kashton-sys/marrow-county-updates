@@ -1,12 +1,21 @@
 MARROW-UPDATE 1
-version=3.15.0
+version=3.15.1
 file=243174d4b04cceb9a1c955c558134b26a8f3413769848fef77f2ae21cbfa378f|26532|How to play.txt
-file=0ef2c16dd833791bc754307198d350f09a0da519f7c649120423d59f7a6fd630|10399232|Marrow County.exe
+file=b4ce9bf9e826c33be7fad2f36a8209f6349aa8b9188c904d3a31d4da58eb3ce8|10483712|Marrow County.exe
 file=bc2d3a7ea773be0e4116451d1f98ac19263918476cc1fb44717c3812536f6612|122368|Marrow Launcher.exe
-file=349ceb945dc9014c3198e486ac7d7edf53ddfbd8ed48d828aa037640bfb0d390|32783|Patch notes.txt
-file=dfce32f303f641cde5f16a0b30c3279be699d1d98319c65fc2ba0529751bc2af|6|version.txt
-file=f08032349dcc70b1cd6fde05b24cf72f3d108b3e52a24e9e2793fe62a4946734|3264|versions.txt
+file=1f09ec7d9a860b2d095699e1cc21f1aa611d55e5def6674a8e2b1ce87ab56c0c|33335|Patch notes.txt
+file=7a23fa5adefd9587b1ce44365180527e9b2ebd676ec3b95d599f6094199db009|6|version.txt
+file=b3fd3a7c49489f046ca4df3e1a1ff849dd6638a1cff8d0f78b1f182fa8f06037|3413|versions.txt
 notes:
+VERSION 3.15.1
+
+You can still play with friends who are on 3.14 or 3.15.0. All your counties still work.
+
+- New counties load faster. On the PC it was tested on, 15 seconds instead of 21. They come out exactly the same.
+- A floor now breaks even when stairs or a ladder stand on it. They come down with it and leave a few planks. Stairs underneath stay up. Concrete still never breaks.
+- Tall towers no longer show walls floating in the air when you look up from under a roof.
+- The Back button no longer covers the last row of the settings.
+
 VERSION 3.15.0
 
 You can still play with friends who are on 3.14. All your counties still work.
