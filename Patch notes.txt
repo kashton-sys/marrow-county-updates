@@ -1,3 +1,12 @@
+VERSION 3.15.1
+
+You can still play with friends who are on 3.14 or 3.15.0. All your counties still work.
+
+- New counties load faster. On the PC it was tested on, 15 seconds instead of 21. They come out exactly the same.
+- A floor now breaks even when stairs or a ladder stand on it. They come down with it and leave a few planks. Stairs underneath stay up. Concrete still never breaks.
+- Tall towers no longer show walls floating in the air when you look up from under a roof.
+- The Back button no longer covers the last row of the settings.
+
 VERSION 3.15.0
 
 You can still play with friends who are on 3.14. All your counties still work.
